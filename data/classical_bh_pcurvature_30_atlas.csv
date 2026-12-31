@@ -1,0 +1,31 @@
+id,katz_phase,differential_galois_group,spacetime_and_mode,governing_number_field,love_status,n_good_primes,p_min,p_max,n_zero,n_nilpotent_nonzero,n_non_nilpotent,frac_zero
+1,Phase 0: {1},{1},"4D Extremal RN (Q=M, s=0, l=2)",Q,"k_l = 0 (pure rational, no log)",52,5,251,51,1,0,0.9808
+2,Phase 0: {1},{1},"4D Extremal RN (Q=M, s=0, l=3)",Q,"k_l = 0 (pure rational, no log)",52,5,251,51,1,0,0.9808
+3,Phase Ia: G_a,G_a,"4D Schwarzschild (s=0, l=2)",Q,k_2 = 0 (Lupsasca Love symmetry),52,5,251,0,52,0,0.0000
+4,Phase Ia: G_a,G_a,"4D Schwarzschild Grav Teukolsky (s=-2, l=2)",Q,k_2 = 0 (Lupsasca Love symmetry),52,5,251,0,52,0,0.0000
+5,Phase Ia: G_a,G_a,"4D Sub-extremal RN (Q/M=3/5, s=0, l=2)",Q,k_2 = 0,51,7,251,0,51,0,0.0000
+6,Phase Ia: G_a,G_a,"4D Axisymmetric Kerr (a/M=3/5, m=0, s=-2, l=2)",Q,k_{20} = 0 (Lupsasca Love symmetry),51,7,251,0,51,0,0.0000
+7,Phase Ia: G_a,G_a,"4D Axisymmetric Kerr-Newman (a=Q=3/5, m=0, l=2)",Q,k_{20} = 0,51,7,251,1,50,0,0.0196
+8,Phase Ia: G_a,G_a,"5D Tangherlini (l=2, l_hat=1 in Z)",Q,k_2^{5D} = 0 (integer l_hat),52,5,251,0,52,0,0.0000
+9,Phase Ia: G_a,G_a,"6D Tangherlini (l=3, l_hat=1 in Z)",Q,k_3^{6D} = 0 (integer l_hat),52,5,251,0,52,0,0.0000
+10,Phase Ib: G_m^reg,G_m (Chebotarev density 1/2),"4D Kerr a/M=3/5, m=1, l=2 (s=0)",Q(i),"Re(k)=0, Im(k)!=0 (tidal heating)",51,7,251,22,1,28,0.4314
+11,Phase Ib: G_m^reg,G_m (Chebotarev density 1/2),"4D Kerr a/M=1/2, m=1, l=2 (s=0)",Q(sqrt(-3)),"Re(k)=0, Im(k)!=0 (tidal heating)",52,5,251,24,1,27,0.4615
+12,Phase Ib: G_m^reg,G_m (Chebotarev density 1/2),"4D Kerr a/M=1/2, m=2, l=3 (s=0)",Q(sqrt(-3)),"Re(k)=0, Im(k)!=0 (tidal heating)",52,5,251,23,2,27,0.4423
+13,Phase Ib: G_m^reg,G_m (Chebotarev density 1/2),"4D Kerr a/M=2/3, m=1, l=2 (s=0)",Q(sqrt(-5)),"Re(k)=0, Im(k)!=0 (tidal heating)",52,5,251,23,0,29,0.4423
+14,Phase Ib: G_m^reg,G_m (Chebotarev density 1/2),"4D Kerr-Newman a=Q=3/5, m=1, l=2 (s=0)",Q(sqrt(-7)),"Re(k)=0, Im(k)!=0 (tidal heating)",51,7,251,23,1,27,0.4510
+15,Phase Ib: G_m^reg,G_m (Chebotarev density 1/2),"5D Equal-Spin Myers-Perry mu=2, a=1/2, m=2, l=2 (even)",Q(sqrt(-7)),"Re(k)=0, Im(k)!=0 (tidal heating)",52,5,251,24,0,28,0.4615
+16,Phase Ic: G_m^irreg,G_m^irreg (density 0),"4D Extremal Kerr (a=M, m=1, s=0, l=2)",Q,"Re(k)=0, Im(k)!=0, irregular horizon",52,5,251,0,0,52,0.0000
+17,Phase Ic: G_m^irreg,G_m^irreg (density 0),"4D Extremal Kerr (a=M, m=2, s=0, l=2)",Q,"Re(k)=0, Im(k)!=0, irregular horizon",52,5,251,0,0,52,0.0000
+18,Phase Ic: G_m^irreg,G_m^irreg (density 0),"4D Extremal Kerr-Newman (a=3/5, Q=4/5, m=1, l=2)",Q,"Re(k)=0, Im(k)!=0, irregular horizon",51,7,251,0,0,51,0.0000
+19,Phase Ic: G_m^irreg,G_m^irreg (density 0),"5D Extremal Equal-Spin MP (mu=1, a=1/2, m=2, l=2)",Q,"Re(k)=0, Im(k)!=0, irregular horizon",52,5,251,0,0,52,0.0000
+20,Phase III: SL2_GM,SL_2 (Gauss-Manin),"5D Tangherlini (l=1, l_hat=1/2, Elliptic PF)",Q,"k_1^{5D} != 0 (nonzero Love, Gauss-Manin)",24,5,101,0,24,0,0.0000
+21,Phase III: SL2_GM,SL_2 (Gauss-Manin),"5D Tangherlini (l=3, l_hat=3/2, Elliptic PF)",Q,"k_3^{5D} != 0 (nonzero Love, Gauss-Manin)",24,5,101,0,24,0,0.0000
+22,Phase III: SL2_GM,SL_2 (Gauss-Manin),"6D Tangherlini (l=2, l_hat=2/3, Gauss-Manin)",Q,"k_2^{6D} != 0 (nonzero Love, Gauss-Manin)",24,5,101,0,24,0,0.0000
+23,Phase III: SL2_GM,SL_2 (Gauss-Manin),"7D Tangherlini (l=2, l_hat=1/2, Elliptic PF)",Q,"k_2^{7D} != 0 (nonzero Love, Gauss-Manin)",24,5,101,0,24,0,0.0000
+24,Phase IIIb: SplitGM,Hybrid Split-GM,"5D Equal-Spin MP (mu=2, a=1/2, m=1, l=1 ODD)",Q(sqrt(-7)),"Re(k)!=0, Im(k)!=0 (running + dissipation)",24,5,101,0,12,12,0.0000
+25,Phase IV: SL2_nGM,SL_2 (non-GM),"4D Schwarzschild-de Sitter (L/3=1/36, l=2)",Q,"k_2^{SdS} != 0 (nonzero Love, non-GM)",24,5,101,0,1,23,0.0000
+26,Phase IIIb: SplitGM,Hybrid Split-GM,"4D Nariai SdS (9*Lambda*M^2=1, l=2)",Q(sqrt(-23)),k_2^{Nariai} != 0 (exact all-l Gauss 2F1 over Q(sqrt(1-4l(l+1)))),24,5,101,0,10,14,0.0000
+27,Phase IV: SL2_nGM,SL_2 (non-GM),"4D Kerr-de Sitter (a=1/2, L/3=1/36, m=0, l=2)",Q,k_{20}^{KdS} != 0 (non-GM),24,5,101,0,1,23,0.0000
+28,Phase IV: SL2_nGM,SL_2 (non-GM),"4D EdGB EFT Black Hole (zeta=1/10, s=0, l=2)",Q,k_2^{EdGB} != 0 (EFT breaks Love -> SL2_nGM!),8,7,31,0,0,8,0.0000
+29,Phase IV: SL2_nGM,SL_2 (non-GM),"4D Cubic-Riemann C^3 EFT BH (eps=1/10, l=2)",Q,k_2^{C^3} != 0 (EFT breaks Love -> SL2_nGM!),13,7,53,0,1,12,0.0000
+30,Phase IV: SL2_nGM,SL_2 (non-GM),"4D Dynamical Schwarzschild (omega=1/2, s=0, l=2)",Q,"k_2^{dyn}(omega) != 0 (RG running, non-GM)",24,5,101,0,0,24,0.0000

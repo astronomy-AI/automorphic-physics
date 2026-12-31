@@ -1,0 +1,21 @@
+regime,pair,fiber_t,n_smooth_primes,best_sato_tate_group,best_group_p,USp4_sigma,SU2xSU2_sigma,M2_a1,mean_a2,g2_modular_form,f4_modular_form,pillar1_bit_exact_match
+smooth_baseline,A*A,1/5,43,USp(4),0.6129,0.200,7.100,0.7778,0.9347,,,
+smooth_baseline,A*B,1/5,43,USp(4),0.1066,1.220,10.730,0.7414,0.6750,,,
+smooth_baseline,A*C,1/5,43,USp(4),0.6781,0.000,7.590,1.0689,0.9694,,,
+smooth_baseline,B*B,1/5,43,USp(4),0.5132,0.000,8.080,1.0851,0.9329,,,
+smooth_baseline,B*C,1/5,43,USp(4),0.6480,0.000,5.450,0.9309,1.1206,,,
+smooth_baseline,C*C,1/5,43,Sym^3(SU(2)),0.5096,0.300,8.250,0.9824,0.9032,,,
+smooth_baseline,a*a,2,42,USp(4),0.4132,0.390,8.560,0.9589,0.8804,,,
+smooth_baseline,a*b,2,43,USp(4),0.0425,1.830,10.990,0.7119,0.6245,,,
+smooth_baseline,a*c,2,43,USp(4),0.6517,0.000,9.590,0.8580,0.7435,,,
+smooth_baseline,a*f,2,43,USp(4),0.5238,0.360,6.230,1.0561,1.0846,,,
+smooth_baseline,b*b,2,43,USp(4),0.8283,0.000,8.070,0.7432,0.8482,,,
+smooth_baseline,b*c,2,43,USp(4),0.3073,0.470,5.270,1.0386,1.1793,,,
+smooth_baseline,b*f,2,43,USp(4),0.0939,1.940,7.550,1.1334,1.0405,,,
+smooth_baseline,c*c,2,42,USp(4),0.6134,0.000,7.280,0.6575,0.8838,,,
+smooth_baseline,c*f,2,43,USp(4),0.8296,0.000,7.700,0.7704,0.8868,,,
+smooth_baseline,f*f,2,42,USp(4),0.4940,0.370,5.510,1.1891,1.1924,,,
+fricke_rank2_attractor,a*a,1/8,47,SU(2)xSU(2),0.7721,7.864,0.000,,,14.2.a.a,14.4.a.a,true
+fricke_rank2_attractor,b*b,1,47,SU(2)xSU(2),0.5410,7.647,0.000,,,11.2.a.a (X_0(11)),22.4.a.a,true
+fricke_rank2_attractor,c*c,-1/9,47,SU(2)xSU(2),0.5775,8.912,0.007,,,30.2.a.a (x) chi_{-3} [cond 90],60.4.a.a (x) chi_{-3} [cond 180],true
+fricke_rank2_attractor,f*f,-1/27,48,N(U(1)xSU(2)),0.9134,8.478,0.000,,,27.2.a.a (X_0(27) CM),54.4.a.a,true

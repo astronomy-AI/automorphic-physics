@@ -1,0 +1,4 @@
+group,level_p,parity_nu,R,a2_times_sqrt2,cusp_ratio_c0_over_cinf,fricke_W2,fe_eps_plus1,fe_eps_minus1,root_number_eps_locked,abs_L_at_half,general_law_eps_eq_minus1_nu_Wp
+Gamma_0(2),2,1,7.2208719760,-1.000000000000,+1.000000000000,1,8.520e-02,1.192e-13,-1,0.0000000000,true
+Gamma_0(2),2,1,8.2736658896,+0.999999999998,-0.999999999999,-1,1.818e-13,2.033e-01,1,2.4933855905,true
+Gamma_0(2),2,1,10.7127069007,+0.999999999964,-0.999999999963,-1,9.670e-13,9.528e-01,1,2.7634547548,true

@@ -1,0 +1,7 @@
+curve_sector,charge_m,dim_weak,dim_cusp,hecke_field,hecke_a2,alpha_certified,alpha_over_p24,grid_rel_diff,split_height_rel_diff,gram_orthogonality_cos,notes
+37.a1,37,139,1,Q,-2,+3.768614057253765e+18,+3.951160762242375e-04,5.20e-16,2.17e-23,N/A,Cusp-form onset in 1/Phi_10; calibrated vs DMZ K_37 to 4.00e-18
+43.a1,43,183,1,Q,-2,+8.33675348126e+20,+5.7100203380e-04,7.37e-11,1.05e-22,N/A,Rational 1D prime curve
+53.a1,53,270,1,Q,-1,-2.77429412e+23,-8.0049122e-05,1.02e-08,2.11e-20,N/A,"First negative sign flip in rational quartet (+,+,-,+)"
+61.a1,61,351,1,Q,-1,21836500853815618164661701.697452286,+1.9539490981791130e-05,8.332e-12,3.447e-39,N/A,640-bit DCT-I bias-free lock (12*c_W FFT int err 9.61e-116)
+67.2.a.b(+),67,419,2,Q(sqrt(5)),(-3+sqrt(5))/2,1496231957859850857633853537.066488,+2.1748131189378580e-05,1.266e-10,4.229e-41,7.867e-51,First irrational Q(sqrt(5)) abelian-surface projection; Z[phi] certified 1272/1272 Ds
+67.2.a.b(-),67,419,2,Q(sqrt(5)),(-3-sqrt(5))/2,-7144931782693113042828845980.4064678,-1.0385349205575875e-04,2.694e-11,2.488e-42,7.867e-51,Opposite-sign Galois partner (ratio alpha_-/alpha_+ = -4.7753)

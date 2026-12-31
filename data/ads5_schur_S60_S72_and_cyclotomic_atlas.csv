@@ -1,0 +1,15 @@
+family_type,label,level_N,weight_k,hecke_degree,chi_order,p_max,ramanujan_violations,a2_norm_or_re,L_central_or_abs_s1,abs_L_oos,FE_primary,FE_oos,notes
+ads5_schur_level1,S_60(SL_2(Z))_emb0,1,60,5,1,200,0,1.657924,7.56809079,0.618521143,5.774e-17,5.774e-17,disc_digits=182; irreducible_Q
+ads5_schur_level1,S_60(SL_2(Z))_emb1,1,60,5,1,200,0,0.912535,2.417576163,1.276239386,6.885e-18,6.885e-18,disc_digits=182; irreducible_Q
+ads5_schur_level1,S_60(SL_2(Z))_emb2,1,60,5,1,200,0,-0.426392,0.0286742435,0.8618043946,1.304e-16,1.304e-16,disc_digits=182; irreducible_Q
+ads5_schur_level1,S_60(SL_2(Z))_emb3,1,60,5,1,200,0,-0.863536,2.612602283,1.571204054,5.239e-18,5.239e-18,disc_digits=182; irreducible_Q
+ads5_schur_level1,S_60(SL_2(Z))_emb4,1,60,5,1,200,0,-1.872815,0.1806196117,3.871460891,1.388e-16,1.388e-16,disc_digits=182; irreducible_Q
+ads5_schur_level1,S_72(SL_2(Z))_emb0,1,72,6,1,150,0,1.845556,10.04892633,0.1148162554,3.961e-16,3.961e-16,disc_digits=325; irreducible_Q
+ads5_schur_level1,S_72(SL_2(Z))_emb1,1,72,6,1,150,0,1.490314,1.498955761,1.640382766,4.369e-18,4.369e-18,disc_digits=325; irreducible_Q
+ads5_schur_level1,S_72(SL_2(Z))_emb2,1,72,6,1,150,0,0.551354,2.906560274,0.7526170391,2.442e-17,2.442e-17,disc_digits=325; irreducible_Q
+ads5_schur_level1,S_72(SL_2(Z))_emb3,1,72,6,1,150,0,0.120482,0.9866876551,0.8052834541,1.974e-17,1.974e-17,disc_digits=325; irreducible_Q
+ads5_schur_level1,S_72(SL_2(Z))_emb4,1,72,6,1,150,0,-1.195800,7.15066291732884644853718e-06,3.623208286,1.506e-66,1.506e-66,disc_digits=325; 66d_cert_nonvanishing; 465.5x_tight_Lehmer_pair_t1=+-0.00194875
+ads5_schur_level1,S_72(SL_2(Z))_emb5,1,72,6,1,150,0,-1.450420,2.401376594,2.281792378,1.555e-17,1.555e-17,disc_digits=325; irreducible_Q
+cyclotomic_nebentypus,5.5.b.a,5,5,1,4,500,0,-1.000000-1.000000i,a_5=20+15i,eps=0.995959-0.089806i,4.988e-15,1.916e-14,non_self_dual_order_4_good_primes=94
+cyclotomic_nebentypus,9.3.c.a,9,3,1,6,500,0,-1.500000-0.866025i,a_3=-1.5+2.59808i,eps=0.984808-0.173648i,1.100e-14,5.321e-15,non_self_dual_order_6_good_primes=94
+cyclotomic_nebentypus,13.2.e.a,13,2,1,6,500,0,-1.500000-0.866025i,a_13=-2.5-2.59808i,eps=0.964246-0.265007i,1.961e-15,2.674e-15,non_self_dual_order_6_good_primes=94

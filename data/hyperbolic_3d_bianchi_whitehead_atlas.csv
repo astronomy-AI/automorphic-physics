@@ -1,0 +1,33 @@
+group_or_manifold,sector,R,lambda_1,root_number_eps,L_central,fe_rel,first_grh_zero_t1,notes
+PSL_2(Z[omega]),A2_dual (P-C-),7.0720041859,51.013243,+1 (N=9 psi3),1.1064972379,4.17e-15,,TRUE global PSL_2(Z[omega]) ground state; eps_3-twisted base change of Gamma_0(9) even Maass r0=R/2
+PSL_2(Z[omega]),even (P+C+),12.5001001700,157.252504,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),even (P+C+),15.0097060700,226.291276,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),A2 (P-C+),16.1372416200,261.410567,+1,1.0895328931,,,"A2<->A2_dual doublet; 5D Pure-GR sector proving Universal eps=+1 (L(1/2,f x chi_3)=1.089533)"
+PSL_2(Z[omega]),A2_dual (P-C-),11.0081133600,122.178560,,,,,Gamma_0(9) base-change singleton
+PSL_2(Z[omega]),A2_dual (P-C-),13.2931627100,177.708175,,,,,Gamma_0(9) base-change singleton
+PSL_2(Z[omega]),A2_dual (P-C-),14.8635983400,221.926556,,,,,Gamma_0(9) base-change singleton
+PSL_2(Z[omega]),A2_dual (P-C-),16.1372416200,261.410567,,,,,A2<->A2_dual doublet
+PSL_2(Z[omega]),even (P+C+),17.0986557064,293.364027,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),even (P+C+),18.8245088147,355.362132,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),even (P+C+),19.0673905227,364.565381,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),even (P+C+),21.0780050975,445.282299,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),even (P+C+),21.1522303569,448.416849,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),A2 (P-C+),19.3509725115,375.460137,,,,,A2<->A2_dual doublet
+PSL_2(Z[omega]),A2 (P-C+),21.9331772501,482.064264,,,,,A2<->A2_dual doublet
+PSL_2(Z[omega]),A2_dual (P-C-),17.3966859129,303.644681,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),A2_dual (P-C-),18.1601386994,330.790638,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),A2_dual (P-C-),19.3509725115,375.460137,,,,,A2<->A2_dual doublet
+PSL_2(Z[omega]),A2_dual (P-C-),20.1789061257,408.188252,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),A2_dual (P-C-),20.9422402750,439.577428,,,,,4-sector certified Eisenstein mode
+PSL_2(Z[omega]),A2_dual (P-C-),21.9331772501,482.064264,,,,,A2<->A2_dual doublet
+PSL_2(Z[omega]),G2 (P+C-),22.6548554542,514.242476,+1,1.1457971732,,,"5D BKL odd Eisenstein EM sector; proves Universal 5D Root-Number Theorem eps=+1 (L(1/2,f x chi_6)=1.595848)"
+PSL_2(Z[omega]),G2 (P+C-),26.2686130281,691.040030,+1,,,,5D BKL odd Eisenstein EM sector (Universal eps=+1)
+PSL_2(Z[omega]),G2 (P+C-),29.0740531322,846.300566,+1,,,,5D BKL odd Eisenstein EM sector (Universal eps=+1)
+PSL_2(Z[i]),odd,17.4513199250,305.548567,+1 (N=16),1.3710540181,6.27e-16,0.5615866773,"Gaussian Bianchi odd 5D BKL form (5 certified GRH zeros; exact Ichino 1,762.87 at r0=17.45)"
+PSL_2(Z[i]),odd,20.7079888060,429.820800,+1 (N=16),1.7198626423,4.98e-15,0.6793537246,Gaussian Bianchi odd 5D BKL form (6 certified GRH zeros)
+PSL_2(Z[i]),odd,22.9623010528,528.267270,+1 (N=16),4.6313492570,8.31e-15,0.7497501011,Gaussian Bianchi odd 5D BKL form (7 certified GRH zeros)
+PSL_2(Z[i]),even,8.5552510419,74.192320,+1 (N=16),2.7562510639,2.37e-15,7.4188915561,"Gaussian Bianchi even form (4 certified GRH zeros in [0,13])"
+PSL_2(Z[i]),even,11.1085673757,124.400269,+1 (N=16),2.5271543153,4.13e-15,1.6171429453,"Gaussian Bianchi even form (4 certified GRH zeros in [0,13])"
+Whitehead_L5a1,cusp+_even,3.4821870000,13.125626,,,,,"First Whitehead link L5a1 Maass ground state (3-horocycle spread=0.0, sv_min=3.50e-8; [0.05,0.55] verified empty)"
+Whitehead_L5a1,cusp+_odd,6.6992609424,45.880097,,,,,"Whitehead L5a1 exact 2(+)2 symmetry quartet (sv_min=4.10e-09, sv_2nd=4.34e-09)"
+Whitehead_L5a1,cusp-_odd,6.6992609424,45.880097,,,,,"Whitehead L5a1 exact 2(+)2 symmetry quartet (sv_min=4.10e-09, sv_2nd=4.34e-09)"

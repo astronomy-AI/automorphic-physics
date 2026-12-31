@@ -1,0 +1,15 @@
+billiard,physics,D_spacetime,H_dim,cusp_algebra,num_cusps,det_Gram,finite_volume,max_S_ii,y_min_norm2,rho_norm2,lambda_cont,lambda1_Dir_lower_bound,R1_Dir_lower_bound,gain_over_KKN09,vol_fkn_mc_1p5M,vol_fkn_se,exact_vol_formula,exact_vol_value,residual_cancellation_class
+GR_D4(AE3),4D Pure Einstein GR,4,2,A_1,1,-2,true,1/4,1.2247448714,1/2,0.2500,29.858813,5.441398,119.4353,5.236112501671e-01,1.9181e-05,pi/6,5.235987755982988e-01,No_mid_strip_candidate
+GR_D5(AE4),5D Pure Einstein GR,5,3,A_2,1,-3,true,1/3,1.1547005384,2,1.0000,106.275780,10.260399,106.2758,8.457502112607e-02,8.6283e-06,Cl_2(pi/3)/12,8.457846720080447e-02,Mechanism_III_NonPrincipal_chi_m3
+GR_D6(AE5),6D Pure Einstein GR,6,4,A_3,1,-4,true,1/2,1.0000000000,5,2.2500,199.642088,14.049629,88.7298,1.370972729946e-02,1.2391e-06,pi^2/720,1.370778389040189e-02,Mechanism_II_BadPrime_p2_Zero
+GR_D7(AE6),7D Pure Einstein GR,7,5,A_4,1,-5,true,3/5,0.8944271910,10,4.0000,319.827341,17.771532,79.9568,2.073788430407e-03,4.9497e-07,,,Mechanism_III_NonPrincipal_chi_5
+GR_D8(AE7),8D Pure Einstein GR,8,6,A_5,1,-6,true,3/4,0.7071067812,35/2,6.2500,351.686154,18.585913,56.2698,2.962144810578e-04,9.0601e-08,,,Mechanism_II_BadPrime_p3_Zero
+GR_D9(AE8),9D Pure Einstein GR,9,7,A_6,1,-7,true,6/7,0.5345224838,28,9.0000,324.827341,17.771532,36.0919,4.110656592539e-05,1.7444e-08,,,Mechanism_III_NonPrincipal_chi_m7
+GR_D10(AE9),10D Pure Einstein GR (Critical Chaos Dim),10,8,A_7,2,-8,true,1,0.0000000000,42,12.2500,12.250000,0.000000,1.0000,5.796136517398e-06,7.6467e-09,,,Mechanism_I_RiemannTrivialZero_zeta_m2
+GR_D11(AE10),11D Pure Einstein GR (Non-Chaotic / Inf Vol),11,9,A_8,3,-9,false,10/9,,60,16.0000,,,,inf,0.0000e+00,,,Infinite_Volume_NonChaotic
+MTheory_E10,"11D M-Theory / 10D Type IIA,IIB (II_{9,1})",11,9,E_8,1,-1,true,1/2,1.0000000000,620,16.0000,24492.618915,156.450052,1530.7887,4.651595872813e-11,4.6862e-15,zeta(5)/(32*|W(E_8)|),4.650870631623848e-11,Mechanism_I_RiemannTrivialZero_zeta_m2
+Het_DE10,10D Heterotic String (D_8^{++}),10,9,D_8,3,-4,true,1,0.0000000000,140,16.0000,16.000000,0.000000,1.0000,2.451527509472e-08,9.9117e-12,,,MultiCusp_D8_2E8
+TypeI_BE10,10D Type I / Heterotic (B_8^{++}),10,9,B_8,2,-1,true,1,0.0000000000,170,16.0000,16.000000,0.000000,1.0000,1.223073384026e-08,1.4471e-11,,,MultiCusp_B8_E8
+SUGRA5D_G2++,5D Minimal Supergravity (G_2^{++}),5,3,G_2,1,-1/3,true,1/3,1.1547005384,14/3,1.0000,246.643487,15.673018,246.6435,4.228958896964e-02,3.4991e-06,Cl_2(pi/3)/24,4.228923360040224e-02,Mechanism_III_NonPrincipal_chi_m3
+SUGRA7D_D4++,7D / 6D-String Hurwitz (D_4^{++}),7,5,D_4,1,-4,true,1/2,1.0000000000,14,4.0000,556.697846,23.509527,139.1745,1.095418157422e-03,2.0313e-07,,,Mechanism_II_BadPrime_p2_Zero
+SUGRA10D_E7++,10D / E_7^{++} Exceptional Billiard,10,8,E_7,1,-2,true,3/4,0.7071067812,399/2,12.2500,3950.222156,62.753264,322.4671,2.131315859007e-08,6.8621e-12,,,SingleCusp_E7

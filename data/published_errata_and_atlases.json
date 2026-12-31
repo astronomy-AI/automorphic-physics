@@ -1,0 +1,3150 @@
+{
+  "metadata": {
+    "title": "Published Literature Errata, 79/79 Paramodular CY3 Census, and Certified Spectral Invariants",
+    "author": "Cameron Buccellato",
+    "date": "2026-12-31",
+    "external_formalization_audited": {
+      "repository": "https://github.com/constantterm/gln",
+      "commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+      "lean_version": "v4.34.1",
+      "challenge_lean_lines": 37779,
+      "challenge_lean_sha256": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+      "comparator_json_theorems": 3858,
+      "comparator_json_sha256": "ed38cb3f4b485b1110c11b77529d609d00f75b31283bc1e75ced2452e8e7b18e",
+      "custom_axioms": 0
+    }
+  },
+  "published_errata_and_refutations": [
+    {
+      "id": "ERR-01",
+      "authors": "Boruch, Di Ubaldo, Haehl, Perlmutter, & Rozali (Nov 2026); Haehl, Reeves, & Rozali (2023)",
+      "arxiv": "2611.33291v1",
+      "location": "Eq. (G.5) and footnote 38",
+      "defect": "Conjectured logarithmic growth L(1, Sym^2 nu_n) ~ (1/(2*pi))*log(n) + 0.8551 for SL_2(Z) Maass norms.",
+      "correction": "Refuted: under Sarnak's p-adic Plancherel measure, asymptotic moments are strictly finite constants (log(n) slope = 0): harmonic = zeta(2) = 1.6449340668, geometric = 2.037131054, arithmetic = zeta(2)^2 = 2.7058080843. Eq. (G.5) overshoots geometric mean at n=1680 (inside their n<=5832 window), induces +1027% wrong-sign breakdown in S_{1|4}(15), and violates Plancherel-Satake anti-correlation r(a_4, L_1^{-1}) = -0.7637.",
+      "verification_metric": "14-digit Rankin-Selberg norm lock (7.80e-15) & zero-miss 321-mode (138 even + 183 odd, R<=75) Selberg trace closure (+1.110e-15 at sigma=3.0); 40-digit Plancherel Euler product; 59 ultra-high-R modes on R in [250.0, 251.5] saturating Plancherel (harm=1.5435 -> zeta(2)=1.6449, geom=1.8423 -> 2.0371)"
+    },
+    {
+      "id": "ERR-02",
+      "authors": "Gegelia & van Straten (2024)",
+      "arxiv": "2408.10183",
+      "location": "Tables_of_euler_factors.tex and main.tex Table 2",
+      "defect": "Six errors across 79 paramodular CY3 Euler tables: (1) 2.K.224 E_7 prints -17^4 T^3 instead of -7^4 T^3; (2) Mirror Quintic N=1562 E_11 prints +11^4 T^3 instead of -11^4 T^3; (3-4) N=2159 and N=2465 copy-paste N=2145 good-prime tables verbatim (FE ~ 3e-3/5e-3); (5-6) Table 2 typos on N=182 (t=-1 -> +1), N=205 (2.K.295 -> 2.K.205), and N=302/315 label swap.",
+      "correction": "Repaired all 6 errors and solved all 4 incomplete/corrupted motives (N=3391, 7057, 2159, 2465) to FE = 1.21e-15 .. 3.86e-15, completing the first 79/79 census (60 Rank 0, 18 Rank 1, 1 Rank 2).",
+      "verification_metric": "FE improved from 3e-3/5e-3 to 1.21e-15..3.86e-15 with 11-12 order runner-up separation"
+    },
+    {
+      "id": "ERR-03",
+      "authors": "Green, Russo, & Vanhove (2010)",
+      "arxiv": "1001.2535v3",
+      "location": "Eq. (B.47) / e:EsExpyT line 4",
+      "defect": "Summation over (m_1, m_2) != (0, 0), m_3 != 0 double-counts the m_1 = 0, m_2 != 0, m_3 != 0 instanton sub-sum already present in line 2.",
+      "correction": "Restrict line 4 summation strictly to m_1 != 0.",
+      "verification_metric": "Residual on generic non-rectangular torus with nonzero axions drops from 1.6601e-4 to 0.000e+00 (58-digit exact) and 9.05e-162 (162-digit 640-bit C11 exact)"
+    },
+    {
+      "id": "ERR-04",
+      "authors": "Collier & Perlmutter (2022)",
+      "arxiv": "2201.05093",
+      "location": "Section 5.8 Eq. (5.71)",
+      "defect": "Strong-coupling formula omits 1/Lambda Riemann-zero poles for depth-2 10D Type IIB amplitudes.",
+      "correction": "Holds to 1.51e-24 for SU(2) integrated correlator G_{2,0} (zero 1/Lambda poles) but fails at leading non-polynomial order O(y^{3/4}) for E_{3/2}^2, D^6 R^4, C_{2,1,1}, and E_{3/2}E_{5/2}; repaired via exact all-y Tier-A RH resurgence.",
+      "verification_metric": "62-digit resurgent lock (2.49e-62 at y = 0.002)"
+    },
+    {
+      "id": "ERR-05",
+      "authors": "Broadhurst (2016)",
+      "arxiv": "1604.03057",
+      "location": "Multi-loop Kloosterman tables (c_9(617^2) and Z_7(7, T))",
+      "defect": "c_9(617^2) copy-pasted from c_9(607^2) = -92449542374608124; bad Euler factor Z_7(7, T) printed -70T.",
+      "correction": "True c_9(617^2) = +163321027131316996; true Z_7(7, T) sign is +70T.",
+      "verification_metric": "L_7 functional equation improves from 6.77e-3 to 1.17e-15"
+    },
+    {
+      "id": "ERR-06",
+      "authors": "Basu, Das, & Krishnan (2025)",
+      "arxiv": "2505.00528v1",
+      "location": "Functional-equation-only ramp claim and elliptic-curve t^4 slope",
+      "defect": "Claimed functional equation alone guarantees an unbroken black-hole Thouless-time ramp.",
+      "correction": "Refuted via real Davenport-Heilbronn f_DH(s) (off-line zero rho_DH = 0.80851718 + 85.69934849i), which punches a 2.21e28x ramp hole (2254x at d=2 beta_*(2)=1/4 for f_DH*zeta), proving GRH is required for all d >= 2. The t^4 elliptic plot is an arithmetic-weight normalization shift.",
+      "verification_metric": "Universal ramp theorem beta_*(d)=(d-1)/(2d) verified across degrees d=1,2,3,4,6,8"
+    },
+    {
+      "id": "ERR-07",
+      "authors": "Benjamin & Chang (2022)",
+      "arxiv": "2208.02259",
+      "location": "Eqs. (4.4), (A.11), (A.16)",
+      "defect": "Dropped 1/pi factor in E_1_hat Fourier sum, inverted clockwise contour sign, and exponent T^{z_k/2}.",
+      "correction": "Restored exact 1/pi normalization, clockwise sign, and exponent T^{(c/2) - (1+z_k)/2}.",
+      "verification_metric": "c=2 SU(3)_1 crossing identity locked to 4.61e-56"
+    },
+    {
+      "id": "ERR-08",
+      "authors": "Godet (2024)",
+      "arxiv": "2405.09833",
+      "location": "Eqs. (165), (166), (180)",
+      "defect": "Normalization/sign slips in 3D Hartle-Hawking resurgent identity and continuation across Re(c)=1.",
+      "correction": "Euclidean Maloney-Witten <-> RH locked to 6.48e-89 (110 zeros); across Lorentzian dS_3 Re(c)=1 Stokes wall, Q-branch explodes to 2.154e107 at y=0.025 burying RH by 3.43e108x except on marginal rays Q^2=2i.",
+      "verification_metric": "160-digit precision proof"
+    },
+    {
+      "id": "ERR-09",
+      "authors": "Candelas, de la Ossa, Elmi, & van Straten (2020); Bonisch, Klemm, Scheidegger, & Zagier (2022)",
+      "arxiv": "1912.06146; 2203.09426",
+      "location": "1912.06146 Eq. (1.3); 2203.09426 Sec. 3.3",
+      "defect": "AESZ34 period coefficient printed a_4 = 7889; BKSZ22 Sec. 3.3 prose printed Gamma_0(32) and copy-pasted f(tau) for X_{4,3}.",
+      "correction": "Exact AESZ34 a_4 = 7885; X_{4,3}(-4) splits into CM 36.2.a.a (FE=2.37e-16) and 180.4.a.b (FE=1.23e-16).",
+      "verification_metric": "50-digit period and 16-digit L-value verification"
+    },
+    {
+      "id": "ERR-10",
+      "authors": "Hartnoll & Yang (Dec 2026)",
+      "arxiv": "2612.30019",
+      "location": "eq:enh (quaternionic adelic forest M >= 2 moments)",
+      "defect": "Asymptotic formula overshoots exact finite-ell connected M=2 moments by 1.55x-2.46x and omits Kesten-McKay factorization breaking at M=3,4.",
+      "correction": "Exact palindromic Kesten-McKay CFKRS shift polynomials + disconnected subtraction lock all 8 M x lambda_2 cells (M=1..4) to 0.28%-5.13%.",
+      "verification_metric": "Verified across 1,466 even Gamma_0(2) newforms (M=4 error reduced from 3.26x to 0.28%)"
+    },
+    {
+      "id": "ERR-11",
+      "authors": "Jejjala, Lei, van Leuven, & Li (2021)",
+      "arxiv": "2104.07030",
+      "location": "Appendix C (open phase constant C(m, n))",
+      "defect": "Moduli-independent phase constant C(m, n) for general order-3 SL_3(Z) matrices m | (n^3 - 1) left undetermined.",
+      "correction": "Proved exact universal closed form C(m, n) == (m - 1)/(4*m) + s(n, m) (mod 2) for all m >= 1, m | (n^3 - 1).",
+      "verification_metric": "Verified to 2.4e-38 .. 4.3e-11 across 52/52 prime, composite, negative-n, and n>m pairs up to m=91"
+    },
+    {
+      "id": "ERR-12",
+      "authors": "Brown, Dorigoni, & Wen (Mar/Sep 2026); Alday, Chester, Dorigoni, Green, & Wen (2023)",
+      "arxiv": "2603.20083; 2310.12322",
+      "location": "2603.20083 Eqs. (eq:spectral), (21), (27)/(eq:E1), (eq:clk), (eq:NP)/(eq:dtilde)/(eq:NPDh), (eq:hN); 2310.12322 Sec. 3.2 Eq. (3.11) L507",
+      "defect": "Six concrete errors in 2603.20083 giant-graviton correlators plus one in 2310.12322: (1) overall -2 normalization mismatch vs Appendix C; (2) Eq. (27)/(eq:E1) drops exponential e^{-2*pi*|k|*tau_2}; (3) Eq. (eq:clk) reverses indices, contradicting 2603.20083's own Appendix B 't Hooft expansion (c_1^(2)=-1/8 not +3/32; c_1^(3)=25/1024 not 405/4096); (4) open-D3-brane prefactor discrepancy -4*exp(pi/2)=-19.2419x decomposing into (-2) norm x 2 internal contradiction (eq:NP -2*sqrt(pi) vs eq:dtilde -4*sqrt(pi)) x exp(+pi/2) missing infinite k-tower resummation; (5) missing factor N in Eq. (21) g_N^(2)(s) 2-loop residue; (6) Eq. (eq:hN) reflection term (s <-> 1-s) with standard Gauss 2F1 generates spurious simple poles at ALL integers s>=2 (O(N^{-N}) on s=2..N with exact 1-loop residue (-1)^N*(N+1)^3/(3*N^{N+2}), then jumping discontinuously to O(1) [-2.0, +5.42..+6.54, growing as s^N] for s>=N+1!), contradicting Eq. (eq:pert-2loop) & Footnote 2. Also 2310.12322 L507 prints sum_{s=6,8,9} instead of s=6,8,10.",
+      "correction": "Repaired all 6 defects, proved exact terminating-hypergeometric polynomial-binomial identity (2.60e-37 vs Gauss 2F1) exposing the O(1) pole jump at s>=N+1, proved SU(N)/U(N) open D3-brane universality, solved exact Free-Fermion polynomials P_3..P_8 plus degree-18 P_9, degree-21 P_10, and degree-24 P_11 via 305-bit 6-prime CRT (refuting strict all-positivity: [N^17]P_9 = 0, [N^20]P_10 < 0, 3 negative coeffs in P_11), and proved universal LC(P_s), P_s(0), and 4 closed-form cumulant laws (5/5 blindly locked on P_11).",
+      "verification_metric": "Spurious eq:hN s=2 residue exact to 0.0e+00 (N=2..4) & <=6.97e-21 (N=2..6); s>=N+1 O(1) pole jump (-2.0, +5.42..+6.54); P_6..P_11 blind-OOS exact through N=27 via 305-bit 6-prime CRT with 5/5 blind cumulant lock at s=11"
+    },
+    {
+      "id": "ERR-13",
+      "authors": "Eric Perlmutter (Sep 2025; Oct/Nov 2026)",
+      "arxiv": "2509.21672v1; 2610.31413v2",
+      "location": "2610.31413v2 Sec. 3.2 (p. 13) & Sec. 3.3-4.2 Eq. (4.10); 2509.21672v1 Sec. 11 Eq. (rhorem)",
+      "defect": "(1) 2610.31413v2 Sec. 3.2 asserted that c<1 Virasoro minimal models have no zeros outside the critical strip (0,1); (2) 2509.21672v1 Sec. 11 Eq. (rhorem) writes a Maass spectral expansion without light-twist convergence boundary; (3) 2610.31413v2 Eq. (4.10) uses weight (s+1), adding a +2/7 artifact to the spectral-edge ceiling 0.57155337 and leaving uniform vanishing of A(s)/(s+1) unproved.",
+      "correction": "(1) Directly refuted via unique 3-prime icosahedral unitary minimal-model difference A_29 - E_8 (h=30=2*3*5; c=144/145, 154/155 < 1), whose 6-term Dirichlet polynomial drives zeros strictly into Re(s)>1 dense up to exact 50-digit supremum 1.2718775548948861 (proved 100% exhaustive across the entire infinite CIZ ADE table, including all 28 even p=6..60 and all 5 exceptional pairwise differences A11-E6, D7-E6, A17-E7, D10-E7, D16-E8); (2) Proved exact R^{-1} Light-Twist Exponential Divergence Theorem (8.97e-86 Laplace-Bessel lock; 2.16e6x blowup on LT4; phantom 61/60 annihilation); (3) Replacing (s+1) by (s+alpha)^{1+eps} unconditionally sharpens Eq. (4.10) by -24.852% (0.57155337 -> 0.42950938), proved globally optimal via the Hopf Boundary-Point Lemma; and via the Sine-Kernel Negative-Covariance Theorem (Cov(I_0,I_d)<0 for all d>=1, Cov_1=-0.254523, Mehta 9.01e-27), repulsive-cell GUE/GOE number variance (a=3/4, b=1/4 -> h>3/2) rigorously attains the exact global floor 0.28122028 (-50.797%) without assuming cell independence (whereas zero-correlation Minkowski L^2 reaches only 0.316424, -44.638%).",
+      "verification_metric": "Direct 2D RS lock on A_29 - E_8 (3.25e-14), Hessian-certified sup 1.2718775549, ultra-deep zero 1.2712124+1266.83i (|P|=7.90e-55); exact Laplace-Bessel R^{-1} identity (1.27e-18); 60.8-digit Chowla-Selberg Appendix D y^{3/4} lock (1.58e-61 at y=0.010); 50-digit Blaschke & Hopf-Lemma verification"
+    },
+    {
+      "id": "ERR-14",
+      "authors": "Victor Godet (May & June 2026)",
+      "arxiv": "2505.03068v2; 2605.05317v2",
+      "location": "2505.03068v2 Sec. 3.2.3 (L809), HHNT (L806), Eq. (ZCFTgen), Sec. 3.3 (L897), Sec. 5.1/App. A.3.1 (L1319/L1830), Sec. 5.3 (L1428, L1538-L1552); 2605.05317v2 HHRiemann (L236), L241, Sec. 5 (L324-L328) & Fig. 2 (plotCMB.pdf)",
+      "defect": "Eight concrete errata/completions across the GL(d) toroidal Hartle-Hawking cosmology program: (E1) Sec. 3.2.3 claims odd d gives better convergence, missing C(d)<0 for D=2 mod 4 (d=5,9,...) triggers single-exponential blowup on one branch per sheet; (E2) sign contradiction ('-' in HHNT/HHRiemann vs true '+' in Sec. 3.2.2), omitted -E_{1/2}(z) residue, and omitted instanton remainder (0.87-1.45 raw error); (E8) 4D Mobius-CFT instanton sum Eq. (ZCFTgen) explicitly drops finite-C quantum -1/4 term (large-C limit, 2.17e-4 at C=5) AND prints primal Q_z(n) instead of dual lattice form Q_{tilde z}(n)=n^T G^{-1} n (356.00x error at C=30); (E3) claims d>=3 Big-Bang Bessel exponents are linear in zeta zeros, missing mass gap Delta_d^2=(d-2)(d+1)(d^2+3d-6)/16 (>0 for all d>=3); (E4) writes V_3^{coord}=zeta(3)/4 (4x error vs true zeta(3)/16 under d*z) and (E,E)=(pi^2/6) delta (2x too high in d*z, 2x too low in Goldfeld Haar 4 d*z); (E5) 3D Sec. 5.3 norm flips -2 Re(chi_0,chi_1) -> +2 Re (10^{+7.63}x shift at G=0.05) and prints divergent F(2*pi*Q^2) (2.87e5x blowup vs F(+2i*pi*Q^2)); (E6) 2605.05317 Sec. 5 uses 2*pi delta (off by ratio-invariant 6/pi=1.90986x) while plotCMB.pdf plots half-residue Cauchy PV (2x mismatch); (E7) Re(s)=(3/2)^- captures a pure unconditional zeta(3/2) subtraction artifact: analytic continuation alpha->1/2^+ collapses linear delta C_l/C_l^{(0)} by 11.32-224.07 dex.",
+      "correction": "Proved Mod-4 Stability Law (4D unique lowest convergent; 6D single-exp blowup); restored '+' sign, -E_{1/2}, and exact instantons (8.55e-42 4D; 1.30e-36 full 5D non-self-dual via Exact Elementary 5D Mobius-Instanton Theorem with dual Q_{tilde z} and exact finite-C -1/4 term); proved Global 3D Big-Bang Uniqueness including the 5D E_{1/2}(z_*)=0 nodal hypersurface (y1_*=3.720314, derivative saddle still beats zeros 61.2x-25,594x); proved V_3^{coord}=zeta(3)/16 & unfolding pi/24 via 6-line exact symbolic SymPy Jacobian (J=4/3, reconciling 4x Goldfeld Haar) + ratio invariance (E,E)/V_3=4 pi^2/(3 zeta(3)); cured 3D Sec. 5.3 & proved Exact Cauchy Bessel-Derivative Theorem (7.78e-20, true O(c^{-2} ln c) tail) locking 10-digit K_{1,1}=+1.971981109 +- 3e-9; and proved the 11.32-224.07-dex alpha->1/2^+ CMB collapse (quadratic O(1/C_*) dominates 5-220+ dex).",
+      "verification_metric": "50-dps 4D lock 8.55e-42; 55-dps 5D dual-Q_{tilde z} lock 1.30e-36 (FE 9.96e-56; primal Q_z errs 356x at C=30); 5D nodal derivative-saddle 2.08% at T=1e-50; 6-line exact symbolic V_3^{coord}=zeta(3)/16; Cauchy Bessel-derivative 7.78e-20 & 10-digit K_{1,1}=+1.971981109; 3.87e-20 CMB lock"
+    },
+    {
+      "id": "ERR-15",
+      "authors": "Gu, Hou, & Jiang (Aug 2026; Phys. Rev. Lett. 137)",
+      "arxiv": "2604.20839v2",
+      "location": "Appendix A Eq. (A3) & cut-lambda-plane harmonic convergence claim (Fig. 1)",
+      "defect": "(1) Eq. (A3) prints the real-analytic Eisenstein Fourier coefficient as sigma_{1-2s}(n)/n^{s-1/2} instead of sigma_{2s-1}(n)/n^{s-1/2}, violating S-invariance |E_s(-1/tau)-E_s(tau)| by 9.668e-4 at tau=0.23+1.35i, s=0.5+3.7i; (2) claims universal single-c_bar cut-lambda-plane convergence of the TTbar harmonic expansion into lambda < 0 cutoff AdS_3.",
+      "correction": "(1) Restoring sigma_{2s-1}(n)/n^{s-1/2} restores S-invariance to 1.871e-46 (46 digits, cross-checked against 212-bit QD to 5.24e-47); (2) proved the exact Light-Twist Convergence Wedge = Complex-Energy Branch-Point Theorem and Universal Virasoro Stress-Tensor Wall: every unitary c>0 2D CFT has theta_crit(c) <= pi/2 + arcsin(1 - c/24) < pi (blocking all lambda < 0 McGough-Mezei-Verlinde cutoff AdS_3), certified directly on 44-digit Ising Eisenstein overlaps e_{1/2+it}(Z_R^{Ising}) across t=12..36 (explaining why GHJ Fig. 1 appeared smooth through t<=20 before exploding 95.7x by t=36, slope +0.219 vs +0.2045) and true SU(2)_1 (2,482 at t=28).",
+      "verification_metric": "Eq. (A3) S-invariance repaired 9.668e-4 -> 1.871e-46 (46 digits); 44-digit two-grid Ising Virasoro Wall rel_diff=9.28e-6 at t=36 (95.7x blowup at lam=-5); GR 6.611.9 exact ratio 1.0000000000; 242/242 Monster Hecke-sign lock (p=1.41e-73) & 138/138 positive E_8 (2-term branch-cut theorem 0.9999968 +- 2.78e-5)"
+    },
+    {
+      "id": "ERR-16",
+      "authors": "Fleig, Koehn, & Nicolai (Lett. Math. Phys. 100, 261, 2012)",
+      "arxiv": "1103.3175",
+      "location": "Section 5: S[E_8] matrix entry (8,8) and E_10 fundamental-domain vertex (v_5, u_5)",
+      "defect": "Two independent algebraic errata in the 11D M-theory E_10 Coxeter-billiard data: (1) S[E_8]_{88} is printed as 2/9 despite (B_{E_8}^{-1})_{88} = 8 and Coxeter mark m_8 = 3; (2) the E_10 vertex height v_5 is printed as 1/sqrt(6) = 0.408248 alongside u_5 satisfying |u_5|^2 = 5/12 = S_{55}[E_8], violating the unit-hemisphere condition |u_5|^2 + v_5^2 = 1 by 5/12.",
+      "correction": "(1) Exact S[E_8]_{88} = (B_{E_8}^{-1})_{88}/(2*m_8^2) = 8/18 = 4/9 (consistent with FKNs own printed vertex v_8 = sqrt(1 - 4/9) = sqrt(5)/3); (2) exact vertex height v_5 = sqrt(1 - 5/12) = sqrt(7/12) = 0.76376262.",
+      "verification_metric": "Exact rational Gauss-Jordan inversion of B_{E_8}; 1.5M-sample 9D FKN Eq. (3.11) MC volume 4.65160e-11 vs exact zeta(5)/(32*|W(E_8)|) = 4.65087e-11 (ratio 1.00016); 60-digit E_10 Eisenstein residue 32/zeta(5) (rel_err 9.96e-60)."
+    }
+  ],
+  "paramodular_cy3_79_census": {
+    "source_atlas": "arXiv:2408.10183",
+    "total_motives": 79,
+    "rank_0_count": 60,
+    "rank_1_count": 18,
+    "rank_2_count": 1,
+    "unique_rank_2_motive": {
+      "conductor_N": 4799,
+      "cydb_id": "2.7",
+      "aesz_id": "#51",
+      "hadamard_op": "C*b",
+      "t_param": 1,
+      "root_number": 1,
+      "bad_factor_E4799": "(1 - 4799*T)*(1 + 16528*T + 4799^3*T^2)",
+      "L_central_2": 5.0018e-54,
+      "L_second_deriv_2": 1.28818216590333,
+      "first_grh_zeros": [
+        2.720302075926,
+        3.492949531166,
+        5.299920220421
+      ],
+      "usp4_p_max": 30000,
+      "usp4_ks_p": 0.4565,
+      "su2_sq_rejection_sigma": 11.58
+    },
+    "repaired_incomplete_and_corrupted_motives": [
+      {
+        "conductor_N": 3391,
+        "cydb_id": "2.7",
+        "t_param": -1,
+        "solution": "E_3391 = (1 + 3391*T)*(1 + 235888*T + 3391^3*T^2)",
+        "fe_rel": 3.86e-15,
+        "analytic_rank": 1,
+        "L_prime_2": 0.584149989161
+      },
+      {
+        "conductor_N": 7057,
+        "cydb_id": "2.20",
+        "t_param": -1,
+        "solution": "E_7057 = (1 - 7057*T)*(1 - 663986*T + 7057^3*T^2)",
+        "fe_rel": 1.21e-15,
+        "analytic_rank": 0,
+        "L_2": 2.472236529684
+      },
+      {
+        "conductor_N": 2159,
+        "cydb_id": "2.1",
+        "t_param": 1,
+        "solution": "p=2: (1, -1), p=3: (6, 10) + exact C11 Hadamard p>=5",
+        "fe_rel": 1.81e-15,
+        "analytic_rank": 1,
+        "L_prime_2": 0.84210633427
+      },
+      {
+        "conductor_N": 2465,
+        "cydb_id": "2.9",
+        "t_param": -1,
+        "solution": "p=2: (-3, 3), p=3: (2, -6) + exact C11 Hadamard p>=7",
+        "fe_rel": 1.23e-15,
+        "analytic_rank": 0,
+        "L_2": 1.7407326301153208
+      }
+    ]
+  },
+  "headline_spectral_invariants": {
+    "eisenstein_bianchi_global_ground_state": {
+      "group": "PSL_2(Z[omega])",
+      "sector": "A2_dual (P=-1, C=-1)",
+      "R": 7.072004185875,
+      "lambda_1": 51.013243,
+      "base_change_origin": "eps_3-twisted quadratic base change of even Gamma_0(9) Maass newform r_0 = R/2 = 3.53600209",
+      "L_psi3_N9_central": 1.1064972379
+    },
+    "recovered_sl2z_even_maass_forms_below_R75": [
+      {
+        "R": 37.8250722906,
+        "L_sym2_1": 1.0572941555,
+        "fe_rel": 4.2e-16
+      },
+      {
+        "R": 41.5555776736,
+        "L_sym2_1": 1.0759251804,
+        "fe_rel": 3.71e-15
+      },
+      {
+        "R": 54.46777802,
+        "L_sym2_1": 3.173867,
+        "fe_rel": 3.38e-14
+      },
+      {
+        "R": 64.7098198449,
+        "L_sym2_1": 3.6932339943,
+        "fe_rel": 1.2e-15
+      },
+      {
+        "R": 67.044223925,
+        "L_sym2_1": 3.4325054327,
+        "fe_rel": 1.23e-14
+      }
+    ],
+    "lorentzian_kloosterman_asymptotic_constants": {
+      "C_1_1": 10.59971744,
+      "C_2_1": 8.92399804,
+      "C_3_1": 10.31601261,
+      "C_4_1": 9.39439122
+    },
+    "ads5_schur_index_cusp_emergence_tower": [
+      {
+        "gauge_group": "U(12)",
+        "first_cusp_form": "Delta_12 (SL_2(Z))",
+        "hecke_field": "Q"
+      },
+      {
+        "gauge_group": "SU(13)",
+        "first_cusp_form": "Delta_12 (SL_2(Z))",
+        "hecke_field": "Q",
+        "exact_coeff": "-17 / 150450048000"
+      },
+      {
+        "gauge_group": "U(24)",
+        "first_cusp_form": "S_24(SL_2(Z))",
+        "hecke_field": "Q(sqrt(144169))"
+      },
+      {
+        "gauge_group": "SU(25)",
+        "first_cusp_form": "S_24(SL_2(Z))",
+        "hecke_field": "Q(sqrt(144169))"
+      },
+      {
+        "gauge_group": "U(26)",
+        "first_cusp_form": "S_26(Gamma_0(2))",
+        "hecke_field": "Q(sqrt(106705))"
+      }
+    ],
+    "fresan_sabbah_yu_p2_invariants_solved": {
+      "M_10": {
+        "r_10": 1,
+        "conductor_N": 30,
+        "root_number": 1,
+        "euler_p2_inv": "(1 - 8*T)*(1 + 6*T + 128*T^2)",
+        "fe_rel": 6.46e-16
+      },
+      "M_12": {
+        "r_12": 2,
+        "conductor_N": 180,
+        "root_number": -1,
+        "euler_p2_inv": "1 - 256*T^2",
+        "fe_rel": 1.06e-15,
+        "analytic_rank": 1,
+        "L_prime_5": 2.83107
+      }
+    },
+    "cy4_smooth_asai_attractors": [
+      {
+        "family": "B_5(t)",
+        "t": -9,
+        "hilbert_field": "Q(sqrt(65))",
+        "asai_twist": "As_K^Q(F)(+1)",
+        "det_char": "chi_65",
+        "p_max_fp2_certified": 2000,
+        "split_primes_exact": "145/145",
+        "inert_e2_zero_exact": "154/154",
+        "inert_chance_prob": 4.38e-47,
+        "ramified_conifold_p": 13,
+        "ramified_genus_core": "+/- 4*sqrt(39)",
+        "conductor_lower_bound": 140400,
+        "z_score_sigma": 52.3
+      },
+      {
+        "family": "B_5(t)",
+        "t": -64,
+        "hilbert_field": "Q(sqrt(85))",
+        "asai_twist": "As_K^Q(F)(+1)",
+        "det_char": "chi_85",
+        "p_max_fp2_certified": 2000,
+        "split_primes_exact": "145/145",
+        "inert_e2_zero_exact": "155/155",
+        "inert_chance_prob": 2.19e-47,
+        "ramified_conifold_p": 17,
+        "ramified_genus_core": "+/- 12*sqrt(34)",
+        "conductor_lower_bound": 100000,
+        "z_score_sigma": 52.3
+      }
+    ],
+    "universal_hadamard_Qi_involution_tower": [
+      {
+        "level_m": 1,
+        "motive": "CY1 Legendre E(-1)",
+        "weight": 1,
+        "rank": 2,
+        "p_max": 45989,
+        "p3mod4_zeros": "2392/2392",
+        "sato_tate": "N_{USp(2)}(U(1))"
+      },
+      {
+        "level_m": 2,
+        "motive": "CY3_1SF(-1) (5PM-1SF BH scattering, N=512)",
+        "weight": 3,
+        "rank": 4,
+        "p_max": 45989,
+        "p3mod4_zeros": "2392/2392",
+        "sato_tate": "N_{USp(4)}(U(2))"
+      },
+      {
+        "level_m": 3,
+        "motive": "CY5 Legendre Hadamard H(1/2^6; 0^6 | -1)",
+        "weight": 5,
+        "rank": 6,
+        "p_max": 45989,
+        "p3mod4_zeros": "2392/2392",
+        "sato_tate": "N_{USp(6)}(U(3))"
+      },
+      {
+        "level_m": 4,
+        "motive": "CY7 Legendre Hadamard H(1/2^8; 0^8 | -1)",
+        "weight": 7,
+        "rank": 8,
+        "p_max": 24989,
+        "p3mod4_zeros": "1360/1360",
+        "sato_tate": "N_{USp(8)}(U(4))"
+      }
+    ],
+    "real_6loop_banana_B6_rigidity": {
+      "singularities": [
+        1,
+        9,
+        25,
+        49
+      ],
+      "B6_minus1_p3mod4_zeros_p25k": "0/1387",
+      "B6_minus1_moments_M2_M4_M6_M8": [
+        0.99871,
+        2.92021,
+        14.0512,
+        91.47
+      ],
+      "blind_rational_scan_count": 58970,
+      "Qi_vanishing_rationals_found": 0,
+      "verdict": "Globally rigid generic USp(6)"
+    },
+    "pgsp4_4packet_2d_C2_building_separation": {
+      "primes_certified": "12/12 (p=2..37)",
+      "paramodular_holomorphic_sk_nogo": "No holomorphic S_k(K(N)) SK lift can have eps(1/2, f) = +1 (Roberts-Schmidt 2208.08939)",
+      "1d_invisible_hps_soudry_opposite_sign": {
+        "lambda_p": 0.0,
+        "mu_tilde_p_formula": "-(p + 1/p)",
+        "breaches_lower_tempered_vertex_minus2": "All primes p >= 2"
+      }
+    },
+    "m004_dehn_surgery_golden_oscillation": {
+      "finite_pq_core_law": "-0.5*ln(p^2 + 12*q^2) + ln(4*sin^2(pi*s/q)) + pi/sqrt(3), s = p^{-1} mod q",
+      "m004_p5_jump_delta_log_Z": 0.9624236501192069,
+      "partition_function_jump_ratio": "phi^2 = (3 + sqrt(5))/2 = 2.6180339887"
+    },
+    "ads5_order3_natural_boundary": {
+      "local_factor_p1mod3": "1 + 2*p^{-s}",
+      "natural_boundary": "Re(s) = 0 (Estermann-Dahlquist)",
+      "cascade_exponents_m16": [
+        -2032,
+        -2048
+      ]
+    },
+    "sugra_8d_fcc_vs_bcc_ewald_35d": {
+      "E_FCC_A3_5half": 9.52269776175926,
+      "E_BCC_A3star_5half": 9.54273090694972,
+      "iota_odd": -0.020033145190460604
+    },
+    "cosmological_box_k3_attractors": {
+      "count": 9,
+      "u_values": [
+        "4/13",
+        "3",
+        "3/4",
+        "16/13",
+        "-3",
+        "-5/4",
+        "7/16",
+        "7/4",
+        "1/12"
+      ],
+      "omega_1_motivic_bridge": "Omega_1 = 4*pi^2 * L(24.3.h.a, 1) = 4*sqrt(6)*pi * L(24.3.h.a, 2) (FE = 5.94e-76)"
+    },
+    "weeks_manifold_1loop_graviton": {
+      "primitives_count_ell_le_5p35": 4710,
+      "systole": 0.5846036850179869,
+      "nonlocal_log_Z_grav": 0.5,
+      "nonlocal_uncertainty": 0.002,
+      "local_volume_term": -0.650158,
+      "total_log_Z_grav": -0.15,
+      "total_uncertainty": 0.002,
+      "convergence_ladder": [
+        {
+          "L_max": 3.8,
+          "n_primitives": 34,
+          "nonlocal": 0.49588,
+          "half_range": 0.02955,
+          "total_1loop": -0.15428
+        },
+        {
+          "L_max": 4.1,
+          "n_primitives": 50,
+          "nonlocal": 0.49101,
+          "half_range": 0.02638,
+          "total_1loop": -0.15915
+        },
+        {
+          "L_max": 4.5,
+          "n_primitives": 75,
+          "nonlocal": 0.49142,
+          "half_range": 0.01141,
+          "total_1loop": -0.15874
+        },
+        {
+          "L_max": 4.75,
+          "n_primitives": 101,
+          "nonlocal": 0.49389,
+          "half_range": 0.00928,
+          "total_1loop": -0.15627
+        },
+        {
+          "L_max": 5.0,
+          "n_primitives": 135,
+          "nonlocal": 0.49656,
+          "half_range": 0.00821,
+          "total_1loop": -0.1536
+        },
+        {
+          "L_max": 5.35,
+          "n_primitives": 4710,
+          "nonlocal": 0.5,
+          "half_range": 0.002,
+          "total_1loop": -0.15016
+        }
+      ]
+    },
+    "parseval_bocherer_so5_6_eigenforms": {
+      "cross_form_pearson_r": 0.9779,
+      "cross_form_rmse": 0.0945,
+      "signs_matched": "6/6",
+      "pooled_864_pair_beta_M": 0.9155,
+      "pooled_864_pair_se_M": 0.1017,
+      "pooled_864_pair_z_sigma": 9.0,
+      "detrended_super_rmt_slope": -1.0665,
+      "detrended_super_rmt_se": 0.0546,
+      "detrended_super_rmt_sigma_vs_naive": 10.38,
+      "eigenforms": [
+        {
+          "name": "Upsilon_20",
+          "weight": 20,
+          "obs_slope": 0.2656,
+          "obs_se": 0.0905,
+          "pred_exact_cauchy_so5": 0.2253,
+          "pred_ad10_only_wrong": 0.965,
+          "detrended_slope": 0.0403,
+          "beta_M": 0.8743,
+          "t_M": 2.67
+        },
+        {
+          "name": "Upsilon_22",
+          "weight": 22,
+          "obs_slope": -0.1429,
+          "obs_se": 0.096,
+          "pred_exact_cauchy_so5": -0.2053,
+          "pred_ad10_only_wrong": 0.1734,
+          "detrended_slope": 0.0623,
+          "beta_M": 1.0349,
+          "t_M": 3.79
+        },
+        {
+          "name": "Upsilon_24a",
+          "weight": 24,
+          "obs_slope": -0.2679,
+          "obs_se": 0.0614,
+          "pred_exact_cauchy_so5": -0.2881,
+          "pred_ad10_only_wrong": -0.1069,
+          "detrended_slope": 0.0203,
+          "beta_M": 1.1764,
+          "t_M": 3.09
+        },
+        {
+          "name": "Upsilon_24b",
+          "weight": 24,
+          "obs_slope": 0.3253,
+          "obs_se": 0.0708,
+          "pred_exact_cauchy_so5": 0.2403,
+          "pred_ad10_only_wrong": -0.0426,
+          "detrended_slope": 0.085,
+          "beta_M": 0.9752,
+          "t_M": 4.18
+        },
+        {
+          "name": "Upsilon_26a",
+          "weight": 26,
+          "obs_slope": -0.0675,
+          "obs_se": 0.0768,
+          "pred_exact_cauchy_so5": -0.2147,
+          "pred_ad10_only_wrong": 0.1668,
+          "detrended_slope": 0.1472,
+          "beta_M": 0.8271,
+          "t_M": 4.21
+        },
+        {
+          "name": "Upsilon_26b",
+          "weight": 26,
+          "obs_slope": 0.2119,
+          "obs_se": 0.0801,
+          "pred_exact_cauchy_so5": 0.0751,
+          "pred_ad10_only_wrong": -0.168,
+          "detrended_slope": 0.1368,
+          "beta_M": 0.8832,
+          "t_M": 3.45
+        }
+      ]
+    },
+    "parabolic_valley_cusped_vs_compact_k44_82": {
+      "weight_window": "k = 44..82",
+      "cusped_sl2z_n_forms": 93,
+      "compact_hurwitz_n_forms": 104,
+      "compact_parabolic_term_exact": 0.0,
+      "cusped_parabolic_defect": -0.10753,
+      "bins": [
+        {
+          "bin": "3..13",
+          "plancherel": 1.1688,
+          "compact_hurwitz": 1.17118,
+          "compact_se": 0.0469,
+          "cusped_sl2z": 1.07645,
+          "z_compact_vs_cusped": 2.02
+        },
+        {
+          "bin": "17..47",
+          "plancherel": 1.03529,
+          "compact_hurwitz": 1.03204,
+          "compact_se": 0.03292,
+          "cusped_sl2z": 0.94025,
+          "z_compact_vs_cusped": 2.79
+        },
+        {
+          "bin": "53..149",
+          "plancherel": 1.01124,
+          "compact_hurwitz": 1.00993,
+          "compact_se": 0.02159,
+          "cusped_sl2z": 0.8948,
+          "z_compact_vs_cusped": 5.33
+        }
+      ]
+    },
+    "sp4_199_zero_courtroom": {
+      "n_atlases": 17,
+      "n_zeros": 199,
+      "n_spacings": 182,
+      "raw_mean_spacing": 0.9888,
+      "mean_r": 0.5895,
+      "se_r": 0.0179,
+      "ks_gue_p": 0.8372,
+      "ks_goe_p": 0.3109,
+      "ks_poisson_sigma": 6.99,
+      "llr_gue_over_goe": 11.11,
+      "llr_gue_over_poisson": 90.75,
+      "sym4_delta12_24zeros_bayes_gue_vs_poisson": 29500000.0,
+      "klein_gl3_72zeros_z_vs_poisson": 7.64,
+      "klein_gl3_72zeros_z_vs_goe": 2.57
+    },
+    "meromorphic_cfkrs_dual_term_ramp": {
+      "universal_beta_star_formula": "(d - 1) / (2 * d)",
+      "d2_vanishing_identity": "D_{pi x pi}(1/2) == 0 identically via 1/zeta(1) = 0",
+      "five_family_naive_rmse": 0.1656,
+      "five_family_cfkrs_rmse": 0.0629,
+      "rmse_improvement_factor": 2.63,
+      "sp4_6form_pooled_cfkrs_pred": 0.881,
+      "sp4_6form_pooled_obs_mean": 0.8523,
+      "sp4_6form_pooled_obs_se": 0.0405,
+      "families": [
+        {
+          "label": "GL_2 Delta_12",
+          "d": 2,
+          "beta_star": 0.25,
+          "cfkrs_pred": 1.0,
+          "obs_ratio": 1.0187
+        },
+        {
+          "label": "GL_2 EC 11a1",
+          "d": 2,
+          "beta_star": 0.25,
+          "cfkrs_pred": 1.0,
+          "obs_ratio": 1.1066
+        },
+        {
+          "label": "GL_2 Maass phi_1",
+          "d": 2,
+          "beta_star": 0.25,
+          "cfkrs_pred": 1.0,
+          "obs_ratio": 1.0909
+        },
+        {
+          "label": "GL_3 Sym^2(phi_1)",
+          "d": 3,
+          "beta_star": 0.3333,
+          "cfkrs_pred": 0.9408,
+          "obs_ratio": 0.879
+        },
+        {
+          "label": "GL_4 phi_1 x phi_2",
+          "d": 4,
+          "beta_star": 0.375,
+          "cfkrs_pred": 0.928,
+          "obs_ratio": 0.901
+        },
+        {
+          "label": "Sp_4(Z) 6-form pooled",
+          "d": 4,
+          "beta_star": 0.375,
+          "cfkrs_pred": 0.881,
+          "obs_ratio": 0.8523
+        },
+        {
+          "label": "Deg-6 Watson",
+          "d": 6,
+          "beta_star": 0.4167,
+          "cfkrs_pred": 0.8343,
+          "obs_ratio": 0.9133
+        },
+        {
+          "label": "Deg-8 Garrett-Ichino [2,12]",
+          "d": 8,
+          "beta_star": 0.4375,
+          "cfkrs_pred": 0.8243,
+          "obs_ratio": 0.7648
+        },
+        {
+          "label": "Deg-8 Garrett-Ichino [12,24]",
+          "d": 8,
+          "beta_star": 0.4375,
+          "cfkrs_pred": 0.7823,
+          "obs_ratio": 0.6656
+        }
+      ]
+    },
+    "davenport_heilbronn_50d_refutation": {
+      "off_line_zero_rho1": "0.80851718245663738555 + 85.699348485377592172i",
+      "fe_rel_55d": 9.244015871582952e-56,
+      "deg2_f_dh_times_zeta_crash_ratio_at_beta_quarter": 2254.15,
+      "rho_4": "0.72425769462681 + 176.702461242856i"
+    },
+    "kerr_chiral_gm_explicit_solutions": {
+      "rational_locus": "Q_N = (5N - 1)/(N + 1), a_N = 2*sqrt(N)/(N + 1), w_N = (N - 1)/4",
+      "N4_a4_5": {
+        "a": "4/5",
+        "Q": "19/5",
+        "w": "3/4",
+        "P3_s_plus2": "1125*r**3 + 1350*r**2 + 5040*r + 3872",
+        "S2_exact": "2*(225*r**2 - 1920*r + 4496)/759375",
+        "Wronskian_times_Delta3": 1
+      },
+      "N9_a3_5": {
+        "a": "3/5",
+        "Q": "22/5",
+        "w": "2",
+        "P3_s_plus2": "500*r**3 + 300*r**2 + 810*r + 279",
+        "deg_S7": 7
+      },
+      "mixed_horizon_branch_det_w1": "Q**4 + 28*Q**3 + 40*Q**2*a**2 + 132*Q**2 + 432*Q*a**2 - 768*Q + 144*a**4 - 2448"
+    },
+    "spectral_arithmetic_frontier_locks": {
+      "sl2z_selberg_trace_closure_R75": {
+        "n_total": 321,
+        "n_even": 138,
+        "n_odd": 183,
+        "recovered_doublet_R": [
+          65.4039068073,
+          65.407352933
+        ],
+        "sigma_3_abs_diff": 1.11e-15,
+        "sigma_5_abs_diff": 1.51e-14,
+        "sigma_8_abs_diff": 5.6e-14
+      },
+      "sl2z_high_R_250_saturation": {
+        "R_window": [
+          250.0,
+          251.5
+        ],
+        "n_modes": 59,
+        "harmonic_L1_sym2": 1.54353,
+        "geometric_L1_sym2": 1.84227
+      },
+      "c72_octic_S36_gen_p47": {
+        "primes_up_to": 47,
+        "n_primes": 15,
+        "n_eigenvalues": 120,
+        "ramanujan_violations": 0,
+        "T47_exact_trace_digits": 59
+      },
+      "upsilon_20_mu_251_world_record": {
+        "p_max": 251,
+        "n_primes": 54,
+        "d3_d4_locks": "108/108",
+        "mu_251_digits": 89
+      },
+      "siegel_26group_2d_sato_tate": {
+        "n_pairs": 234,
+        "d3_d4_locks": "468/468",
+        "winner": "USp(4) (0.00 sigma, p=0.500)",
+        "su2_sq_rejection_sigma": 19.25
+      },
+      "hadamard_cy3_rational_ntt_rigidity": {
+        "n_rationals": 1382,
+        "n_families": 6,
+        "total_evals": 746280,
+        "elapsed_s": 0.06,
+        "su2_sq_rejection_sigma_range": [
+          8.0,
+          12.6
+        ]
+      },
+      "kl5_su5_monodromy_p2000": {
+        "n_primes": 301,
+        "deligne_violations": 0,
+        "ks_abs_z_p": 0.5207,
+        "re_E_z5": 0.554
+      },
+      "ads5_cubic_S36_and_quartic_S48": {
+        "S36_galois_group": "S_3",
+        "S36_T2_minpoly": [
+          1,
+          -139656,
+          -59208339456,
+          -1467625047588864
+        ],
+        "S48_degree": 4,
+        "S48_T2_minpoly": [
+          1,
+          -5785560,
+          -467142374034432,
+          1426830562183253852160,
+          3297913828840214320807673856
+        ],
+        "max_fe_rel": 6.95e-15
+      },
+      "irregular_cusp_gamma0_8_12_dichotomy": {
+        "Gamma0_8_chi8_n_modes_R_le_6p2": 10,
+        "Gamma0_8_chi8_irregular_cusps": [
+          "1/2 (kappa=1/2)",
+          "1/4 (kappa=1/2)"
+        ],
+        "dihedral_Qsqrt2_mult1_R": [
+          1.782213978201,
+          3.56442795643,
+          5.346641934453
+        ],
+        "non_dihedral_mult2_R": [
+          2.946441970603,
+          3.879328713325,
+          4.527220807831,
+          4.590429629207,
+          5.126324397243,
+          5.991432633399,
+          6.07823810809
+        ],
+        "Gamma0_12_chi12_ground_Qsqrt3_R": 2.38549209613,
+        "Gamma0_12_chi12_ground_mult": 2
+      },
+      "siegel_26group_2d_sato_tate_top6": [
+        {
+          "group": "USp(4)",
+          "sigma_2d": 0.0,
+          "p_geom": 0.49993,
+          "ks_1d_p": 0.39167
+        },
+        {
+          "group": "USp(6)",
+          "sigma_2d": 0.428,
+          "p_geom": 0.34626,
+          "ks_1d_p": 0.22298
+        },
+        {
+          "group": "Sym^3(SU(2))",
+          "sigma_2d": 2.677,
+          "p_geom": 0.02177,
+          "ks_1d_p": 0.01086
+        },
+        {
+          "group": "N(SU(2)xSU(2))",
+          "sigma_2d": 10.868,
+          "p_geom": 0.0,
+          "ks_1d_p": 0.0
+        },
+        {
+          "group": "U(1)xSU(2)",
+          "sigma_2d": 12.603,
+          "p_geom": 0.0,
+          "ks_1d_p": 0.0
+        },
+        {
+          "group": "SU(2)xSU(2)",
+          "sigma_2d": 19.251,
+          "p_geom": 0.0,
+          "ks_1d_p": 0.00015
+        }
+      ]
+    },
+    "typeiib_d6r4_62digit_resurgence_ladder": {
+      "s1": 1.5,
+      "s2": 1.5,
+      "n_zeros": 80,
+      "precision_bits": 212,
+      "ladder": [
+        {
+          "y": 0.5,
+          "P_nz_direct": 0.126360948176755,
+          "F_RH": 0.0014453565001886623,
+          "cp_eq571_omission_rel_err": 0.011438316355199256,
+          "exact_rh_closure_rel_err": 7.963118657705218e-09
+        },
+        {
+          "y": 0.1,
+          "P_nz_direct": 65.17158176391082,
+          "F_RH": -3.370223869856707e-05,
+          "cp_eq571_omission_rel_err": 5.171308994870813e-07,
+          "exact_rh_closure_rel_err": 1.4304787363701727e-55
+        },
+        {
+          "y": 0.02,
+          "P_nz_direct": 2656.2282212693594,
+          "F_RH": -0.00013432482388243613,
+          "cp_eq571_omission_rel_err": 5.0569760085692085e-08,
+          "exact_rh_closure_rel_err": 2.4611602025979445e-62
+        },
+        {
+          "y": 0.005,
+          "P_nz_direct": 46569.112220353854,
+          "F_RH": 3.815050824711695e-05,
+          "cp_eq571_omission_rel_err": 8.192234386302644e-10,
+          "exact_rh_closure_rel_err": 2.558188824196259e-62
+        },
+        {
+          "y": 0.002,
+          "P_nz_direct": 296489.8717533136,
+          "F_RH": 1.632857231085736e-05,
+          "cp_eq571_omission_rel_err": 5.5072951444503675e-11,
+          "exact_rh_closure_rel_err": 2.486872867394764e-62
+        }
+      ]
+    },
+    "dimreg_pcurvature_symanzik_degree_law": {
+      "global_Fp_z_yukawa_frobenius": "z^{(L-1)(p-1)} * Delta(z)^{p-1} * (Psi_p^{L-1})_{0, L-1} == (-1)^{L-1} * H_p(z)^2 (mod p)",
+      "dimreg_nilpotency_formula": "nilp_index(Psi_p(L_{L, eps})) = L - floor(L*d_p/p) - floor((L+1)*d_p/p), d_p = min(eps mod p, -eps mod p)",
+      "total_exact_checks": "875/875 (L=2..5, unseen primes through p=43, 0 exceptions)",
+      "three_phases": {
+        "even_D_0_2_4_6": "d_p = 0 => nilp_index = L (maximal unipotent Calabi-Yau J_L)",
+        "odd_D_1_3_5": "d_p = (p-1)/2 => nilp_index = 0 (pure algebraic collapse Psi_p == 0)",
+        "fractional_D_2_minus_2a_over_b": "100% globally nilpotent with Chebotarev-periodic cyclic index via Lee-Pomeransky b-fold cover"
+      }
+    },
+    "fivepm_silver_unit_grh_13_zeros": {
+      "motive": "CY3_1SF(lam = 17 - 12*sqrt(2))",
+      "field": "Q(sqrt(2))",
+      "conductor_N": 512,
+      "root_number": 1,
+      "L_2": 0.685602592792,
+      "max_fe_abs": 4.636427468134552e-15,
+      "sato_tate_50k_su2_sq_vs_usp4_sigma": 10.28,
+      "zeros_t": [
+        2.9004699347,
+        4.3696885353,
+        5.6390196122,
+        6.6640063496,
+        7.3273516775,
+        8.6149084969,
+        9.1504417323,
+        9.9309261787,
+        10.9540147154,
+        11.2711874827,
+        12.4075542237,
+        12.9379877111,
+        13.444129855
+      ]
+    },
+    "ramanujan_pgl3_and_css_qldpc": {
+      "complexes": {
+        "PGL3_F3": {
+          "N": 5616,
+          "E": 73008,
+          "T": 97344,
+          "lam1_unnorm": 0.53635,
+          "garland_bound_unnorm": 0.535898,
+          "excess_pct": 0.0842,
+          "h1_vanishes": true
+        },
+        "PGL3_F4": {
+          "N": 60480,
+          "E": 1270080,
+          "T": 2116800,
+          "lam1_unnorm": 1.000185,
+          "garland_bound_unnorm": 1.0,
+          "excess_pct": 0.0185,
+          "h1_vanishes": true
+        },
+        "PGL3_F5": {
+          "N": 372000,
+          "E": 11532000,
+          "T": 23064000,
+          "lam1_unnorm": 1.52853668,
+          "garland_bound_unnorm": 1.52786405,
+          "excess_pct": 0.04402,
+          "h1_vanishes": true,
+          "lanczos_steps": 120,
+          "tightening_factor": 4.51,
+          "grad_energy_frac": 9.12e-07,
+          "gradient_contaminated": false
+        }
+      },
+      "css_qldpc_showdown": {
+        "n_qubits": 351,
+        "ramanujan_k_logical": 56,
+        "bottlenecked_k_logical": 60,
+        "p_err_0p01_ramanujan_LER": 0.04,
+        "p_err_0p01_bottlenecked_LER": 0.06,
+        "win_ratio_at_p0p01": 1.5,
+        "ler_curve": [
+          {
+            "p_err": 0.01,
+            "ramanujan_LER": 0.04,
+            "bottlenecked_LER": 0.06
+          },
+          {
+            "p_err": 0.02,
+            "ramanujan_LER": 0.184167,
+            "bottlenecked_LER": 0.245
+          },
+          {
+            "p_err": 0.03,
+            "ramanujan_LER": 0.429167,
+            "bottlenecked_LER": 0.494167
+          },
+          {
+            "p_err": 0.05,
+            "ramanujan_LER": 0.8375,
+            "bottlenecked_LER": 0.8775
+          },
+          {
+            "p_err": 0.07,
+            "ramanujan_LER": 0.976667,
+            "bottlenecked_LER": 0.985833
+          }
+        ]
+      },
+      "css_qldpc_native_c11_2p8M_trials": {
+        "native_c11_throughput_trials_per_sec": 1093866,
+        "total_trials": 2800000,
+        "paley13_ss_Z_sector_p005_p010_ratio": [
+          1.6553,
+          1.4023
+        ],
+        "paley13_ss_Z_sector_p010_z_sigma": 12.3,
+        "paley13_ss_X_sector_p010_ratio_and_z": [
+          1.0059,
+          0.3
+        ],
+        "unencoded_incidence_hgp_ratio_range": [
+          1.0,
+          1.02
+        ],
+        "exact_k_matched_680_12_paley17_vs_circ17_p020_ratio": 0.892,
+        "diagnostic_finding": "Check-rank asymmetry (k=56 vs 60) and local port-ordering stabilizer degeneracy (782 vs 678) confound naive lambda_2 LER comparisons; both X and Z sectors at matched [[n,k]] must be benchmarked."
+      },
+      "css_port_symmetry_decoupling_3p6M_trials": {
+        "total_trials": 3600000,
+        "n_random_port_seeds": 30,
+        "trials_per_seed": 20000,
+        "paley13_vs_circ13_p001_exact_k52_matched": {
+          "k_distribution_all_30_seeds": "30/30 exact [[351, 52]]",
+          "det_ratio": 1.350289,
+          "random_port_ratio_circ_over_paley": 1.078668,
+          "pure_ramanujan_win_pct": 7.87,
+          "welch_t_sigma": 3.89,
+          "welch_p": 0.00026,
+          "mann_whitney_p": 0.000667,
+          "local_4cycles_c4_Hss": [
+            13,
+            13
+          ]
+        },
+        "paley17_vs_circ17_reversal_eliminated": {
+          "p002_det_vs_random_ratio": [
+            0.883292,
+            1.02882
+          ],
+          "p002_welch_p": 0.1959,
+          "p003_det_vs_random_ratio": [
+            0.914431,
+            1.020746
+          ],
+          "p003_welch_p": 0.2452,
+          "local_4cycles_c4_Hss": [
+            85,
+            85
+          ],
+          "mechanism": "Deterministic -43% LER depression was pure {+k,-k} port alignment, NOT bulk 4-cycles; randomized ports eliminate the Circ(17) reversal completely."
+        }
+      }
+    },
+    "n4_bh_1overphi10_petersson_quartet": {
+      "description": "Zero-prior-art canonical regularized Petersson projections of 1/Phi_10 across the complete rational 1D prime quartet (37.a1, 43.a1, 53.a1, 61.a1; DMZ K_37 calibration 4.00e-18), Universal Modular-Degree Gross-Kohnen-Zagier Period Law kappa_m = r_m*c_E^2/(deg(phi_E)*Omega_{E,eff}^-) locking 12/12 optimal curves (24/24 twists) to 3.46e-38 (refuting naive 1/(2*Omega^-) by 2x on 4/5 composite onsets), and 326-zero GUE courtroom.",
+      "dmz_K37_literature_calibration": {
+        "computed_alpha": "-0.28176178498959956879756076",
+        "dmz_published_c2_over_c1": "-0.2817617849895995699256",
+        "rel_diff": 4.003376588512148e-18,
+        "grid_rel_diff": 8.10127268191466e-42,
+        "split_rel_diff": 1.5311584213290304e-34
+      },
+      "rational_1d_prime_quartet": [
+        {
+          "curve": "37.a1",
+          "m": 37,
+          "dim_J2m_weak": 139,
+          "crt_equations_checked": 304,
+          "p24_m_plus_1": "9537992210458653910200",
+          "alpha_canonical": "3768614057253765370.3211298",
+          "alpha_over_p24": "0.0003951160762242375365683",
+          "grid_rel_diff": 5.196387011660217e-16,
+          "split_height_rel_diff": 2.166095289242413e-23,
+          "omega_minus_38d": "2.45138938198679006085422483186652522534",
+          "waldspurger_kappa_1_over_2OmegaMinus_38d": "0.20396596463788321082834639082758350247",
+          "waldspurger_qd_spread": 2.657410735063746e-38,
+          "waldspurger_rel_err_vs_exact": 3.072459187110896e-38
+        },
+        {
+          "curve": "43.a1",
+          "m": 43,
+          "dim_J2m_weak": 183,
+          "crt_equations_checked": 396,
+          "p24_m_plus_1": "1460021679052070827818150",
+          "alpha_canonical": "833675348126050888257.4857",
+          "alpha_over_p24": "0.0005710020337967312742017",
+          "grid_rel_diff": 7.369908148136183e-11,
+          "split_height_rel_diff": 1.0480976024377377e-22,
+          "omega_minus_38d": "2.72636483634086719278536139264173998220",
+          "waldspurger_kappa_1_over_2OmegaMinus_38d": "0.18339438410270299976767721191282347098",
+          "waldspurger_qd_spread": 1.11062457135183e-38,
+          "waldspurger_rel_err_vs_exact": 2.8154978285522265e-38
+        },
+        {
+          "curve": "53.a1",
+          "m": 53,
+          "dim_J2m_weak": 270,
+          "crt_equations_checked": 594,
+          "p24_m_plus_1": "3465739592541816773212609400",
+          "alpha_canonical": "-277429411779518163354608.25",
+          "alpha_over_p24": "-0.00008004912209115167886644",
+          "grid_rel_diff": 1.0162769148162186e-08,
+          "split_height_rel_diff": 2.1063082089845043e-20,
+          "omega_minus_38d": "3.08118134027566269526385697061558722053",
+          "waldspurger_kappa_1_over_2OmegaMinus_38d": "0.16227542126918979718274462839004618873",
+          "waldspurger_qd_spread": 1.3646447587942762e-38,
+          "waldspurger_rel_err_vs_exact": 3.113181978078991e-38
+        },
+        {
+          "curve": "61.a1",
+          "m": 61,
+          "dim_J2m_weak": 351,
+          "crt_equations_checked": 744,
+          "p24_m_plus_1": "1117557303522649362192696855768",
+          "alpha_canonical": "21836500692075936139682546.0",
+          "alpha_over_p24": "0.00001953949083706505358153",
+          "grid_rel_diff": 0.0002867959622413371,
+          "split_height_rel_diff": 2.2886737199631975e-18,
+          "omega_minus_38d": "1.99441095676893917781632454563045603723",
+          "waldspurger_kappa_1_over_2OmegaMinus_38d": "0.25070058821278682136440828744701029904",
+          "waldspurger_qd_spread": 1.188252090643808e-38,
+          "waldspurger_rel_err_vs_exact": 3.187787409649571e-38
+        }
+      ],
+      "sign_pattern_and_decay": "+, +, -, + (53.a1 sign flip negative; ~30x amplitude decay from m=43 to m=61)",
+      "waldspurger_203_twists_summary": {
+        "total_twists_evaluated": 203,
+        "nonzero_twists": 171,
+        "rank2_vanishings": 32,
+        "rank2_Ldd_half_range": [
+          6.2531,
+          123.9042
+        ],
+        "su2_sato_tate_primes_total": 20528,
+        "hasse_weil_violations": 0
+      },
+      "grh_326_zero_gue_goe_poisson_courtroom": {
+        "n_zeros": 326,
+        "n_spacings": 314,
+        "ks_GUE": {
+          "stat": 0.02803,
+          "p": 0.96023
+        },
+        "ks_GOE": {
+          "stat": 0.0802,
+          "p": 0.03328
+        },
+        "ks_Poisson": {
+          "stat": 0.28411,
+          "p": 6.385e-23
+        },
+        "delta_LL_GUE_minus_GOE": 15.563,
+        "bayes_factor_GUE_over_GOE": 5742000.0,
+        "delta_LL_GUE_minus_Poisson": 148.979,
+        "mean_r": 0.6033,
+        "se_r": 0.013,
+        "z_r_vs_GOE": 5.2,
+        "z_r_vs_Poisson": 16.74
+      },
+      "universal_modular_degree_gkz_12curve_law": {
+        "formula": "kappa_m = r_m * c_E^2 / (deg(phi_E) * Omega_{E,eff}^-) = r_m * c_E^2 * Omega_real^+ / (2 * deg(phi_E) * Area(Lambda_E))",
+        "curves_verified": 12,
+        "prime_curves_deg2": [
+          "37.a1",
+          "43.a1",
+          "53.a1",
+          "61.a1",
+          "79.a1",
+          "83.a1",
+          "89.a1"
+        ],
+        "composite_curves_tested": [
+          "57.a1 (deg=4)",
+          "58.a1 (deg=4)",
+          "65.a1 (deg=2)",
+          "77.a1 (deg=4)",
+          "82.a1 (deg=4)"
+        ],
+        "naive_1_over_2Omega_refuted_by_2x_on": [
+          "57.a1",
+          "58.a1",
+          "77.a1",
+          "82.a1"
+        ],
+        "decisive_control_pair": "65.a1 (deg=2) vs 82.a1 (deg=4): identical omega=2, c_inf=2, tors=Z/2, gcd=1",
+        "max_rel_err_across_24_twists": 3.456e-38,
+        "r_m_and_c_E": [
+          1,
+          1
+        ],
+        "note_61a1_petersson_grid": "61.a1 canonical Petersson projection has 2.87e-4 (3.5-digit) grid uncertainty vs 8-15 digits on 37/43/53"
+      }
+    },
+    "ads2_kloosterman_wall_m24_and_high_level_weil": {
+      "description": "AdS_2/Z_c Kloosterman-Rademacher critical w=+1/2 wall: 8/8 exact M_24 H^(2) microstates at C=50,000, high-level O(c log c) Weil Kloosterman cancellation to C=4,000 across N=4m <= 268, and exact Bridge A / Bridge B analytic bounds.",
+      "m24_exact_microstates_C50000": [
+        {
+          "n": 1,
+          "exact_coeff": 90,
+          "sharp_C50000": 90.028389,
+          "sharp_abs_err": 0.028389,
+          "smooth_abs_err": 0.012587,
+          "smooth_log_slope": -0.5063
+        },
+        {
+          "n": 2,
+          "exact_coeff": 462,
+          "sharp_C50000": 461.995358,
+          "sharp_abs_err": 0.004642,
+          "smooth_abs_err": 0.010261,
+          "smooth_log_slope": -0.459
+        },
+        {
+          "n": 3,
+          "exact_coeff": 1540,
+          "sharp_C50000": 1539.99043,
+          "sharp_abs_err": 0.00957,
+          "smooth_abs_err": 0.00156,
+          "smooth_log_slope": -0.7239
+        },
+        {
+          "n": 4,
+          "exact_coeff": 4554,
+          "sharp_C50000": 4554.004024,
+          "sharp_abs_err": 0.004024,
+          "smooth_abs_err": 0.009308,
+          "smooth_log_slope": -0.5187
+        },
+        {
+          "n": 5,
+          "exact_coeff": 11592,
+          "sharp_C50000": 11591.997475,
+          "sharp_abs_err": 0.002525,
+          "smooth_abs_err": 0.007019,
+          "smooth_log_slope": -0.585
+        },
+        {
+          "n": 6,
+          "exact_coeff": 27830,
+          "sharp_C50000": 27829.989846,
+          "sharp_abs_err": 0.010154,
+          "smooth_abs_err": 0.007376,
+          "smooth_log_slope": -0.4519
+        },
+        {
+          "n": 7,
+          "exact_coeff": 61686,
+          "sharp_C50000": 61685.984734,
+          "sharp_abs_err": 0.015266,
+          "smooth_abs_err": 0.002892,
+          "smooth_log_slope": -0.4632
+        },
+        {
+          "n": 8,
+          "exact_coeff": 131100,
+          "sharp_C50000": 131100.010338,
+          "sharp_abs_err": 0.010338,
+          "smooth_abs_err": 0.003974,
+          "smooth_log_slope": -0.3876
+        }
+      ],
+      "high_level_weil_C4000": [
+        {
+          "m": 1,
+          "congruence_level_4m": 4,
+          "C_max": 4000,
+          "C_over_level": 1000.0,
+          "sharp_cancel_factor": 9.61,
+          "dyadic_smooth_shells": [
+            {
+              "X": 400,
+              "smooth_shell_abs": 0.03743,
+              "smooth_shell_weil": 0.872,
+              "smooth_cancel_factor": 23.29
+            },
+            {
+              "X": 800,
+              "smooth_shell_abs": 0.03731,
+              "smooth_shell_weil": 1.256,
+              "smooth_cancel_factor": 33.65
+            },
+            {
+              "X": 1600,
+              "smooth_shell_abs": 0.01082,
+              "smooth_shell_weil": 1.487,
+              "smooth_cancel_factor": 137.45
+            },
+            {
+              "X": 3200,
+              "smooth_shell_abs": 0.01157,
+              "smooth_shell_weil": 2.124,
+              "smooth_cancel_factor": 183.58
+            },
+            {
+              "X": 4000,
+              "smooth_shell_abs": 0.011,
+              "smooth_shell_weil": 2.311,
+              "smooth_cancel_factor": 210.05
+            }
+          ]
+        },
+        {
+          "m": 37,
+          "congruence_level_4m": 148,
+          "C_max": 4000,
+          "C_over_level": 27.03,
+          "sharp_cancel_factor": 28.65,
+          "dyadic_smooth_shells": [
+            {
+              "X": 400,
+              "smooth_shell_abs": 0.02253,
+              "smooth_shell_weil": 0.125,
+              "smooth_cancel_factor": 5.56
+            },
+            {
+              "X": 800,
+              "smooth_shell_abs": 0.04311,
+              "smooth_shell_weil": 0.178,
+              "smooth_cancel_factor": 4.14
+            },
+            {
+              "X": 1600,
+              "smooth_shell_abs": 0.05144,
+              "smooth_shell_weil": 0.241,
+              "smooth_cancel_factor": 4.69
+            },
+            {
+              "X": 3200,
+              "smooth_shell_abs": 0.03232,
+              "smooth_shell_weil": 0.287,
+              "smooth_cancel_factor": 8.87
+            },
+            {
+              "X": 4000,
+              "smooth_shell_abs": 0.03181,
+              "smooth_shell_weil": 0.36,
+              "smooth_cancel_factor": 11.32
+            }
+          ]
+        },
+        {
+          "m": 43,
+          "congruence_level_4m": 172,
+          "C_max": 4000,
+          "C_over_level": 23.26,
+          "sharp_cancel_factor": 160.3,
+          "dyadic_smooth_shells": [
+            {
+              "X": 400,
+              "smooth_shell_abs": 0.02527,
+              "smooth_shell_weil": 0.182,
+              "smooth_cancel_factor": 7.18
+            },
+            {
+              "X": 800,
+              "smooth_shell_abs": 0.02074,
+              "smooth_shell_weil": 0.269,
+              "smooth_cancel_factor": 12.97
+            },
+            {
+              "X": 1600,
+              "smooth_shell_abs": 0.05403,
+              "smooth_shell_weil": 0.346,
+              "smooth_cancel_factor": 6.41
+            },
+            {
+              "X": 3200,
+              "smooth_shell_abs": 0.02414,
+              "smooth_shell_weil": 0.446,
+              "smooth_cancel_factor": 18.49
+            },
+            {
+              "X": 4000,
+              "smooth_shell_abs": 0.02177,
+              "smooth_shell_weil": 0.481,
+              "smooth_cancel_factor": 22.1
+            }
+          ]
+        },
+        {
+          "m": 53,
+          "congruence_level_4m": 212,
+          "C_max": 4000,
+          "C_over_level": 18.87,
+          "sharp_cancel_factor": 34.96,
+          "dyadic_smooth_shells": [
+            {
+              "X": 400,
+              "smooth_shell_abs": 0.04517,
+              "smooth_shell_weil": 0.11,
+              "smooth_cancel_factor": 2.44
+            },
+            {
+              "X": 800,
+              "smooth_shell_abs": 0.02248,
+              "smooth_shell_weil": 0.148,
+              "smooth_cancel_factor": 6.59
+            },
+            {
+              "X": 1600,
+              "smooth_shell_abs": 0.01521,
+              "smooth_shell_weil": 0.19,
+              "smooth_cancel_factor": 12.48
+            },
+            {
+              "X": 3200,
+              "smooth_shell_abs": 0.01478,
+              "smooth_shell_weil": 0.279,
+              "smooth_cancel_factor": 18.9
+            },
+            {
+              "X": 4000,
+              "smooth_shell_abs": 0.04027,
+              "smooth_shell_weil": 0.313,
+              "smooth_cancel_factor": 7.77
+            }
+          ]
+        },
+        {
+          "m": 67,
+          "congruence_level_4m": 268,
+          "C_max": 4000,
+          "C_over_level": 14.93,
+          "sharp_cancel_factor": 26.49,
+          "dyadic_smooth_shells": [
+            {
+              "X": 400,
+              "smooth_shell_abs": 0.01063,
+              "smooth_shell_weil": 0.075,
+              "smooth_cancel_factor": 7.06
+            },
+            {
+              "X": 800,
+              "smooth_shell_abs": 0.01545,
+              "smooth_shell_weil": 0.103,
+              "smooth_cancel_factor": 6.64
+            },
+            {
+              "X": 1600,
+              "smooth_shell_abs": 0.01987,
+              "smooth_shell_weil": 0.151,
+              "smooth_cancel_factor": 7.59
+            },
+            {
+              "X": 3200,
+              "smooth_shell_abs": 0.0357,
+              "smooth_shell_weil": 0.179,
+              "smooth_cancel_factor": 5.01
+            },
+            {
+              "X": 4000,
+              "smooth_shell_abs": 0.01386,
+              "smooth_shell_weil": 0.207,
+              "smooth_cancel_factor": 14.96
+            }
+          ]
+        }
+      ],
+      "bridge_a_kuznetsov_recalibration": {
+        "half_int_sharp_fixed_mn_gain_dex": 0.0,
+        "half_int_smoothed_gain_dex_C1e12_C1e20": [
+          1.3125,
+          2.1875
+        ],
+        "int_weight_sharp_gain_dex_C1e12_C1e20": [
+          0.625,
+          1.0417
+        ],
+        "int_weight_smoothed_gain_dex_C1e12_C1e20": [
+          2.625,
+          4.375
+        ]
+      },
+      "bridge_b_chandee_waldspurger_gain_dex": {
+        "D_1e50_chandee_3_8_and_carneiro_log2": [
+          4.8421,
+          5.1067
+        ],
+        "D_1e100_chandee_3_8_and_carneiro_log2": [
+          10.5114,
+          10.978
+        ]
+      }
+    },
+    "chl_five_orbifolds_m24_twining": {
+      "description": "Exact O(m^2) holomorphic-quotient recurrence across all 5 CHL Z_N orbifolds (N=1,2,3,5,7), proving dim S_k(Gamma_0(N), chi_N) = 0 unconditionally and unifying -g_2^(N) = Z_{K3, g} with M_24 conjugacy classes 1A, 2A, 3A, 5A, 7A.",
+      "single_centered_positivity_fundamental_chamber": "271/271",
+      "appell_lerch_m1_m2_m3_all_5_chl": "15/15",
+      "one_over_phi10_p24_locks_to_m67": "68/68",
+      "orbifolds": [
+        {
+          "N": 1,
+          "m24_class": "1A",
+          "weight_k": 10,
+          "witten_index_minus_g2": 24,
+          "partition_locks": "21/21",
+          "twisted_dyon_index_1_1_0": 50064,
+          "twisted_dyon_index_1_1_1": 130329,
+          "single_centered_1_1_1": 25353
+        },
+        {
+          "N": 2,
+          "m24_class": "2A",
+          "weight_k": 6,
+          "witten_index_minus_g2": 8,
+          "partition_locks": "21/21",
+          "twisted_dyon_index_1_1_0": -1328,
+          "twisted_dyon_index_1_1_1": 3209,
+          "single_centered_1_1_1": 505
+        },
+        {
+          "N": 3,
+          "m24_class": "3A",
+          "weight_k": 4,
+          "witten_index_minus_g2": 6,
+          "partition_locks": "21/21",
+          "twisted_dyon_index_1_1_0": -588,
+          "twisted_dyon_index_1_1_1": 1026,
+          "single_centered_1_1_1": 297
+        },
+        {
+          "N": 5,
+          "m24_class": "5A",
+          "weight_k": 2,
+          "witten_index_minus_g2": 4,
+          "partition_locks": "21/21",
+          "twisted_dyon_index_1_1_0": -176,
+          "twisted_dyon_index_1_1_1": 294,
+          "single_centered_1_1_1": 98
+        },
+        {
+          "N": 7,
+          "m24_class": "7A",
+          "weight_k": 1,
+          "witten_index_minus_g2": 3,
+          "partition_locks": "21/21",
+          "twisted_dyon_index_1_1_0": -84,
+          "twisted_dyon_index_1_1_1": 129,
+          "single_centered_1_1_1": 48
+        }
+      ]
+    },
+    "c96_c128_siegel_321_maass_and_fricke_cy3": {
+      "description": "High-weight Siegel Maeda tower through c=96 (S_48) and c=128 (S_64), zero-miss 321-mode SL_2(Z) Selberg trace closure, 6-decade Lorentzian RMT_2, automatic complex Nebentypus Gamma_0(8, chi_8) Atkin-Li L-locks, 36/36 Hadamard CY3 + Universal Fricke Self-Hadamard Rank-2 Attractors, and quintic S_60 / sextic S_72 Schur Hecke fields.",
+      "witten_gravity_siegel_tower": {
+        "weights_hecke_solved": [
+          38,
+          40,
+          42,
+          44,
+          46,
+          48
+        ],
+        "S48_c96_dim_total_sk_generic": [
+          26,
+          7,
+          19
+        ],
+        "S48_T5_trace_digits": 34,
+        "generic_charpolys_irreducible": "13/13",
+        "ramanujan_satake_violations": "0/179",
+        "max_abs_a1": 3.30598,
+        "full_span_verified_through_k": 64,
+        "S64_c128_dim_and_deficit": [
+          54,
+          0
+        ]
+      },
+      "complex_saddle_rmt2_6decade": {
+        "n_modes": 321,
+        "T_over_beta_range": [
+          0.1,
+          100000.0
+        ],
+        "total_k_complex_evals": 64200,
+        "elapsed_s": 0.9109,
+        "max_err_at_1e5_vs_mpmath35": 4.878e-13,
+        "accuracy_gain_over_naive_contour": 214000000000.0,
+        "speedup_over_naive_contour": 4.26
+      },
+      "gamma0_8_chi8_complex_atkin_li_locks": {
+        "non_dihedral_pairs_split_and_locked": 7,
+        "abs_a2_exact": 1.0,
+        "fe_rel_range": [
+          9.576e-14,
+          4.414e-11
+        ]
+      },
+      "universal_fricke_self_hadamard_cy3_attractors": {
+        "hadamard_pairs_certified": "36/36 (288/288 primes)",
+        "ntt_blind_scan_evals": 371776,
+        "ntt_blind_scan_s": 0.0373,
+        "AA_m1_256_p3mod4_zeros_le_2500": "184/184",
+        "fricke_total_smooth_primes_P2_eq_P1": "189/189",
+        "attractors": [
+          {
+            "pair": "a*a",
+            "t": "1/8",
+            "g2": "14.2.a.a",
+            "f4": "14.4.a.a",
+            "eps_f4": 1,
+            "ST": "SU(2)xSU(2)",
+            "usp4_reject_sigma": 7.864
+          },
+          {
+            "pair": "b*b",
+            "t": "1",
+            "g2": "11.2.a.a",
+            "f4": "22.4.a.a",
+            "eps_f4": -1,
+            "ST": "SU(2)xSU(2)",
+            "usp4_reject_sigma": 7.647
+          },
+          {
+            "pair": "c*c",
+            "t": "-1/9",
+            "g2": "30.2.a.a x chi_{-3}",
+            "f4": "60.4.a.a x chi_{-3}",
+            "eps_f4": -1,
+            "ST": "SU(2)xSU(2)",
+            "usp4_reject_sigma": 8.912
+          },
+          {
+            "pair": "d*d",
+            "t": "-1/32",
+            "g2": "48.2.a.a",
+            "f4": "48.4.a.a",
+            "eps_f4": 1,
+            "ST": "SU(2)xSU(2)",
+            "usp4_reject_sigma": 7.186
+          },
+          {
+            "pair": "e*e",
+            "t": "-1/72",
+            "g2": "102.2.a.x x chi_{-3}",
+            "f4": "102.4.a.x x chi_{-3}",
+            "eps_f4": 1,
+            "ST": "SU(2)xSU(2)",
+            "usp4_reject_sigma": 9.559
+          },
+          {
+            "pair": "f*f",
+            "t": "-1/27",
+            "g2": "27.2.a.a (CM)",
+            "f4": "54.4.a.a",
+            "eps_f4": 1,
+            "ST": "N(U(1)xSU(2))",
+            "usp4_reject_sigma": 8.478
+          }
+        ],
+        "complete_zagier_sporadic_coverage": "6/6 (all Zagier 2009 Table 1 pencils: a, b, c, d, e, f)",
+        "conductor_divisor_law": "Every prime dividing Zagier A divides exact cond(f_4) across 6/6",
+        "algebraic_hodge_proof": "Unique minimal deg-5 PF operators (n_free=0), exact Fricke covariance (gauge -C^5), smooth indicial roots {0,1,3,4} at t*=-1/C vs conifold {0,1,1,2} at +1/C for 6/6",
+        "root_number_bifurcation_40d": "All 6/6 g_2 have eps=+1 (rank 0); f_4 has eps=-1 => L(f_4,2)=0 identically on b*b(+1) and c*c(-1/9) (FE ~ 1e-40)"
+      },
+      "quintic_S60_sextic_S72_and_cyclotomic_nebentypus": {
+        "S60_deg5_trace_rel_err": 3.642e-16,
+        "S60_qd_max_fe": 1.388e-16,
+        "S72_deg6_trace_rel_err": 1.158e-15,
+        "S72_qd_max_fe": 1.675e-12,
+        "S72_emb4_near_zero_L_half": 7.1507e-06,
+        "cyclotomic_forms_max_fe": 1.916e-14,
+        "S72_emb4_66digit_L_half": "0.00000715066291732884644853718213468568450823877452097",
+        "S72_emb4_66digit_FE": 1.506394643396505e-66,
+        "S72_emb4_precision_gain": 1.11e+54,
+        "S72_emb4_central_lehmer_t1": "0.001948749925717289910503326102334054704297379275",
+        "S72_emb4_lehmer_tighter_than_mean_factor": 465.47,
+        "S72_emb4_second_zero_t2": 2.1858529
+      }
+    },
+    "n4_sym_finite_N_maass_and_sign_flow": {
+      "description": "Direct finite-N non-perturbative Maass cusp-form detections in 4D N=4 SYM integrated correlator H_N(tau) via 106-bit DD Nekrasov localization & exact zero-Nekrasov DGW cross-checks, proving the Thunderbolt Laplacian-Maass Law, first-ever SU(3) n=2 sign flip, exact N=2..400 Depth-2 Remainder Mass-Inversion overshoot (mu_eff -> +12), and all-order large-N holomorphic-vs-Maass dichotomy.",
+      "su2_nekrasov_6modes": {
+        "C_SU2_i": 0.6083355455250161,
+        "C_SU2_vs_DGW_err": 7.6e-27,
+        "analytic_dLapH_modularity": 2.07e-23,
+        "green_identity_err_n1": 7.65e-13,
+        "sign_signature_n1_to_6": "-,-,+, -,+, -",
+        "phi_1_overlap": -8.1782e-12,
+        "phi_6_overlap": -5.97e-20,
+        "snr_range": [
+          940000000.0,
+          1.04e+18
+        ],
+        "thunderbolt_mu_eff_range": [
+          -6.283,
+          -0.76
+        ]
+      },
+      "su3_cured_784node_spectrometer": {
+        "H_SU3_i_exact": 56.01530766107006,
+        "C_SU3_vs_DGW_err": 2.48e-17,
+        "modularity_dH_0p23_1p07i": 1.02e-15,
+        "phi_1_overlap": -2.92598578e-11,
+        "phi_1_snr": 242872.0,
+        "phi_1_tb_ratio": 1.01816,
+        "phi_2_overlap_first_sign_flip": 4.810146e-15,
+        "phi_2_snr": 2192.0,
+        "phi_2_tb_ratio": 1.019648
+      },
+      "finite_N_sign_locking_phase_diagram": {
+        "N_range": [
+          2,
+          40
+        ],
+        "amplitude_peak_N": 6,
+        "n2_double_sign_flip_N": [
+          3,
+          25
+        ],
+        "full_negative_lock_N": 25,
+        "N40_asymp_ratio_phi1": 0.98734,
+        "N_range_proxy_sweep": [
+          2,
+          400
+        ],
+        "TB_N_overshoot_asymptote_n1_n2": [
+          1.063114,
+          1.038107
+        ],
+        "TB_N_overshoot_crossing_N": {
+          "n1": 50,
+          "n2": 400
+        },
+        "depth2_remainder_mass_inversion_mu_eff_n1": {
+          "N2": -0.7596,
+          "N3": -3.3912,
+          "N_inf": 12.0
+        },
+        "tb_vs_true_H_O_N2_slope_n3_distortion_factor": 7.02,
+        "scope_clarification": "TB_N is the zero-remainder Thunderbolt proxy (dividing by -lambda_n instead of -(lambda_n+12)); N*TB_N/Asymp_n overshoots 1.0 to (lambda_n+12)/lambda_n, proving the depth-2 remainder R_N never decouples and undergoes universal mass inversion mu_eff -> +12."
+      },
+      "large_N_holomorphic_vs_maass_dichotomy": {
+        "universal_holomorphic_cancel_ratio": "1 : -4 : 3",
+        "corrected_O_N_minus2_jacquet_shalika_prefactor": "+(405/64)*(lam - 28)/((lam + 42)*(lam + 20))",
+        "complete_even_sl2z_maass_atlas_R75": 138,
+        "max_fe": 3.32e-15,
+        "negative_L_half_count": 0,
+        "sign_definite_all_7_channels": "138/138"
+      }
+    },
+    "gno_gamma0_2_3_fricke_parity_and_resurgence": {
+      "description": "GNO Langlands S-duality for SO(2N+1)/USp(2N) (Gamma_0(2)) and G_2 (Gamma_0(3)): lowered holomorphic cusp thresholds, complete 19-mode Fricke-split Maass newform atlas, Fricke-Parity Selection Rule, 51-digit Manin ratios, and 25-digit p-adic + RH resurgence.",
+      "complete_19mode_atlas_R4_16": {
+        "gamma0_2_count": 5,
+        "gamma0_3_count": 14,
+        "total_modes": 19,
+        "max_fe": 1.74e-15,
+        "ramanujan_pass": "19/19",
+        "fricke_minus1_L_half_zero": "8/8",
+        "fricke_plus1_L_half_range": [
+          0.3961,
+          5.7091
+        ]
+      },
+      "manin_period_ratios_51d": {
+        "S8_Gamma0_2_even_L2_L4": "4/3",
+        "S8_Gamma0_2_odd_L1_L3": "30/17",
+        "S6_Gamma0_3_even_L2_L4": "1",
+        "S6_Gamma0_3_odd_L1_L3": "18/13"
+      },
+      "dual_padic_rh_resurgence_25d": {
+        "G02_Wp_plus1_rel_err": 6.78e-25,
+        "G02_Wp_plus1_omit_padic_blowup": 6.42e+21,
+        "G03_Wp_plus1_rel_err": 1.3e-24,
+        "G03_Wp_plus1_omit_padic_blowup": 1.07e+22,
+        "G03_Wp_minus1_rel_err": 5.86e-24
+      },
+      "general_fricke_parity_law": {
+        "formula": "eps(phi) = (-1)^nu * W_p",
+        "even_parity_nu0_rule": "W_p = -1 => L(1/2) = 0 (8/8 modes across Gamma_0(2), Gamma_0(3))",
+        "odd_parity_nu1_inversion_Gamma0_2": [
+          {
+            "R": 7.220871976,
+            "W2": 1,
+            "eps": -1,
+            "fe": 1.19e-13,
+            "abs_L_half": 0.0
+          },
+          {
+            "R": 8.2736658896,
+            "W2": -1,
+            "eps": 1,
+            "fe": 1.82e-13,
+            "abs_L_half": 2.493386
+          },
+          {
+            "R": 10.7127069007,
+            "W2": -1,
+            "eps": 1,
+            "fe": 9.67e-13,
+            "abs_L_half": 2.763455
+          }
+        ]
+      }
+    },
+    "giant_gravitons_2603_six_errata_and_P7_P8": {
+      "description": "Six verified errata in arXiv:2603.20083 giant-graviton correlators (including discontinuous O(1) Eq. (eq:hN) pole jump at s >= N+1), SU(N)/U(N) open D3-brane universality, exact degree-12 P_7(N) and degree-15 P_8(N) Free-Fermion polynomials, and universal all-s asymptotic laws.",
+      "suN_over_uN_open_D3_ratios_N8_to_48": [
+        0.8481,
+        0.8678,
+        0.899,
+        0.9268,
+        0.9467
+      ],
+      "eq_hN_spurious_s2_residue_formula": "(-1)^N * (N + 1)^3 / (3 * N^{N + 2})",
+      "eq_hN_spurious_s2_max_err_N2_to_6": 6.97e-21,
+      "P7_deg12_factored": "(N^12 + 5*N^11 + 22*N^10 + 128*N^9 + 640*N^8 + 2343*N^7 + 6040*N^6 + 10415*N^5 + 11325*N^4 + 7578*N^3 + 3564*N^2 + 883*N + 120)/9360",
+      "P7_all_13_coeffs_positive": true,
+      "universal_LC_formula": "1 / ((s - 1)! * (2*s - 1))",
+      "universal_P_at_0_formula": "1 / (2 * floor(s / 2) * (2*s - 1))",
+      "gwtc6_61event_null_min_shortfall_dex": 126.4,
+      "P6_blind_oos_N12_to_18_exact": "7/7",
+      "P7_blind_oos_N15_to_18_exact": "4/4",
+      "P8_deg15_all_16_coeffs_positive": true,
+      "P8_blind_oos_N18_exact": true,
+      "P8_LC_exact": "1/75600 = 1/(7!*15)",
+      "P8_at_0_exact": "1/120 = 1/(2*4*15)",
+      "eq_hN_binomial_identity_vs_2F1_err": 2.6e-37,
+      "eq_hN_O1_pole_jump_s_ge_Nplus1": {
+        "N2_s3_s4": [
+          -2.025,
+          5.4241
+        ],
+        "N3_s4_s5": [
+          -1.9398,
+          5.7574
+        ],
+        "N4_s5_s6": [
+          -2.0266,
+          6.543
+        ]
+      }
+    },
+    "cft_lfunctions_btz_edge_and_offline_escape": {
+      "description": "Confrontation of Perlmutter's CFT L-function and BTZ spectral-edge program (arXiv:2509.21672v1, 2610.31413v2) against constantterm/gln, 212-bit QD/C11 engines, and 61/61 real LVK GWTC-6.0 BBHs.",
+      "gln_additive_multiplicative_wall": {
+        "cft_non_euler_primitives_in_gln": 0,
+        "selberg_structure_line": 23753,
+        "selberg_euler_line": 23768,
+        "isobaric_orders_add_to_mul_lines": [
+          33594,
+          33597
+        ],
+        "is_order_norm_twist_zeros_line": 33590,
+        "root_RH_line": 37637
+      },
+      "infinite_ciz_ade_uniqueness_and_A29_E8": {
+        "even_p_verified": "28/28 (p=6..60: P_{A-D}=2^{-u}-(p/2)^{-u})",
+        "direct_2D_RS_locks": {
+          "A4_D4_s3": 7.25e-16,
+          "A29_E8_s3": 3.25e-14
+        },
+        "A29_E8_exact_u_max": "1.543755109789772227158610874966",
+        "A29_E8_exact_Re_max": "1.271877554894886113579305437483",
+        "hessian_eigs_at_00": [
+          -0.15693485,
+          -0.04502387
+        ],
+        "complete_Re_gt_1_t200_count": 11,
+        "deepest_certified_t2000": {
+          "re": 1.271212396064475,
+          "im": 1266.831116435559,
+          "abs_P": 7.9e-55,
+          "gap_to_sup": 0.00066516
+        },
+        "maass_null_max_4modes": 1.645e-12,
+        "all_5_exceptional_ciz_diffs_closed": [
+          "A11-E6 = (1-2^{-u})(2^{-u}+3^{-u})",
+          "D7-E6 = 3^{-u}-4^{-u}",
+          "A17-E7 = (1-3^{-u})(2^{-u}+3^{-u})",
+          "D10-E7 = 3^{-u}(1-2^{-u})",
+          "D16-E8 = (1-2^{-u})(3^{-u}+5^{-u})"
+        ]
+      },
+      "universal_c_gt_1_offline_escape": {
+        "c2_virasoro_R_crit_B_pole_annihilation": 1.5263754294722096,
+        "c2_virasoro_R_crit_A_bsd_rank3": 1.5291906471231709,
+        "c2_virasoro_bsd_rank3_L_ddd_half": -0.20453261433069578,
+        "SU3_minus_SU2sq_complete_counts_t40_t60": [
+          2,
+          5
+        ],
+        "SU3_minus_SU2sq_kronecker_sup_Re": 3.6030863560956696,
+        "SU3_minus_SU2sq_deepest_t60": {
+          "re": 3.5315164905563687,
+          "im": 22.142396577489674,
+          "qd_rel": 3.19e-61
+        },
+        "SU3_minus_SU2sq_Re_gt_2p50_t500_count": 17,
+        "SU3_minus_SU2sq_deepest_t500": {
+          "re": 3.587884885098594,
+          "im": 240.22481022862968,
+          "abs_res": 3.44e-49
+        },
+        "y2i_minus_SU3_complete_Re_gt_1_t40_count": 8,
+        "stark_epstein_y_crit_35d": "7.0555079554481827624746111103429276",
+        "niemeier_c24_24zeros_cured_dok_res_range": [
+          5.41e-39,
+          5.38e-36
+        ],
+        "niemeier_c24_deepest_zero_Leech_A1_24": {
+          "re": "7.4185216331134083842963366842435616887",
+          "im": "9.0539073542442310424882437852173125768"
+        }
+      },
+      "light_twist_divergence_and_60d_chowla_selberg": {
+        "exact_laplace_bessel_rel_err_R10": 1.27e-18,
+        "LT4_c5_raw_blowup_13modes": 2160000.0,
+        "LT3_slope_err_raw_vs_true_Rinv": [
+          -0.0597,
+          -0.0135
+        ],
+        "phantom_spin1_lam_exact": "61/60",
+        "SU2sq_SU3_first_unmatched_spin1": "11/12 (mult -4)",
+        "chowla_selberg_avg_Z_60d": "0.0404298214961783988805475789662618205334194842433260120709506",
+        "chowla_selberg_vs_eta_diff": 2.39e-80,
+        "y0p015_75z_rel_err": 9.34e-61,
+        "y0p010_75z_rel_err_and_digits": [
+          1.58e-61,
+          60.8
+        ],
+        "offline_RH_0p05_shift_degradation_y0p04": "6.10e-16 -> 7.78e-2 (14.1 dex)",
+        "A4_D4_highT_null_max_diff": 1.11e-16
+      },
+      "blaschke_hopf_extremality_and_rzu": {
+        "perlmutter_eq410": 0.5715533732941713,
+        "unconditional_h2p5": 0.4295093818111523,
+        "unconditional_improvement_pct": 24.85227,
+        "quadrature_h2": 0.3164240061774586,
+        "global_analytic_floor_hmin": [
+          1.6715623635112473,
+          0.28122028110789704
+        ],
+        "global_floor_improvement_pct": 50.7972,
+        "rmt_numvar_exponents_ab": [
+          0.75,
+          0.25
+        ],
+        "rmt_numvar_Q_hmin_c24_to_2000": [
+          0.33608,
+          0.15903
+        ],
+        "I_minus2_T50000_vs_15_over_pi2_rel": 4.31e-05,
+        "M2_RH_asymptotic_sharpening_T10_20_50": [
+          14.66,
+          27.96,
+          70.67
+        ],
+        "M2_RH_explicit_CHD24_over_Littlewood_range": [
+          9200.0,
+          65100.0
+        ],
+        "A29_E8_exact_RZU_limits": {
+          "M2_over_T": 12,
+          "J_over_T": "168/29 * zeta(2) = 9.52927321"
+        },
+        "narain_true_RZU_growth_T20_to_120": {
+          "J_over_T_factor": 7.37,
+          "M2_over_T_factor": 3.26
+        },
+        "sine_kernel_negative_covariance_theorem": {
+          "mehta_sigma2_quad_err": 9.01e-27,
+          "Cov_I0_I1_L10": -0.254523,
+          "Cov_I0_I2_L10": -0.014582,
+          "strictly_negative_all_d_ge_1": true,
+          "gue_true_over_sum_cell_vars_M10_100_1000": [
+            0.1403,
+            0.0181,
+            0.00221
+          ],
+          "minkowski_zero_corr_ab_h_ceiling": [
+            1.25,
+            0.25,
+            2.0,
+            0.316424
+          ],
+          "minkowski_Q_hmin_diverges_c24_to_2000": [
+            1.6729,
+            7.2263
+          ],
+          "repulsive_gue_goe_Q_hmin_c24_to_2000": {
+            "GUE": [
+              0.3361,
+              0.159
+            ],
+            "GOE": [
+              0.4753,
+              0.2249
+            ]
+          }
+        }
+      },
+      "kerr_cft_astrophysical_null_61_gwtc6": {
+        "gwtc6_log10_cL_range": [
+          79.3,
+          81.004
+        ],
+        "gwtc6_max_cL_event": "GW250912_064008",
+        "EHT_SgrA_M87_log10_cL": [
+          90.192,
+          96.581
+        ],
+        "planck_10Mpl_cL_and_S_BH": [
+          1080.0,
+          902.2
+        ]
+      }
+    },
+    "nonsolvable_artin_a5_tower_and_257zero_psl2f7_courtroom": {
+      "description": "First complete degree-60 non-solvable icosahedral A_5 Galois closure factorization (GL_3, GL_3', GL_4, GL_5 at N=635,292,025) unlocked by 2-adic mod-4 Frobenius-Hensel lift, plus 257-zero 3-field non-solvable PSL_2(F_7) GL_3 GUE courtroom.",
+      "A5_355_tower": {
+        "p2_class": "5B",
+        "rho3_GL3": {
+          "N": 126025,
+          "FE_half": 1.55e-15,
+          "n_zeros": 25,
+          "ArgP": 25.0,
+          "t1": 0.958898075
+        },
+        "rho3_conj_GL3": {
+          "N": 126025,
+          "FE_half": 4.44e-15
+        },
+        "rho4_GL4": {
+          "N": 126025,
+          "FE_half": 4.44e-16,
+          "n_zeros": 20,
+          "ArgP": 20.0,
+          "t1": 1.341639539
+        },
+        "rho5_GL5": {
+          "N": 635292025,
+          "FE_half": 6.77e-15,
+          "n_zeros": 18,
+          "ArgP": 18.0,
+          "t1": 0.70745681
+        }
+      },
+      "psl2_f7_3field_257zero_courtroom": {
+        "fields": {
+          "Trinks": 106,
+          "LaMacchia": 79,
+          "Kluners_1417": 72
+        },
+        "total_zeros": 257,
+        "n_spacings": 254,
+        "mean_r": 0.6276,
+        "se_r": 0.0142,
+        "ks_p_GUE": 0.6996,
+        "ks_p_GOE": 0.00554,
+        "z_vs_GOE": 6.84,
+        "LLR_GUE_vs_GOE": 20.09,
+        "Bayes_GUE_vs_GOE": 532000000.0,
+        "z_vs_Poisson": 17.03,
+        "kluners_g_negx_34zero_mirror_max_diff": 2.05e-09
+      }
+    },
+    "pizer_24prime_forests_highk_km_and_nsd_sl3_ramp": {
+      "description": "24-prime definite quaternion weight-2 cusp census (q_0 <= 89, 24/24 exact dim S_2 = h-1), 1,086 high-weight multi-component h=2 newforms cleanly above k_c ~ 30 locking Kesten-McKay CFKRS, and live 15-form non-self-dual SL_3(Z) dual-term ramp lock.",
+      "weight2_24prime_census": "24/24 primes q_0 <= 89 (h = 1..8) exact dim S_2(Gamma_0(q_0)) = h - 1, 0 Ramanujan violations",
+      "multicomp_h2_highk_newforms": 1086,
+      "max_abs_z_KM_16cells": 0.98,
+      "ST_rejection_per_sector_sigma": [
+        3.68,
+        3.74,
+        3.86,
+        3.95
+      ],
+      "pooled_ST_rejection_sigma_gt": 7.6,
+      "nsd_sl3_15form_cfkrs_ramp": {
+        "pos_t_4_18_obs_vs_pred": [
+          0.9168,
+          0.9145
+        ],
+        "pos_t_4_18_tstat_sigma": 0.05,
+        "neg_t_m18_m4_obs_vs_pred": [
+          0.6729,
+          0.8296
+        ],
+        "chiral_suppression_obs_vs_pred": [
+          0.2439,
+          0.0849
+        ]
+      }
+    },
+    "hightemp_spinning_rmt2_and_R95_maass_549_audit": {
+      "description": "High-temperature spinning Lorentzian RMT_2 phase map down to beta=0.02 via exact Bessel-duality kernel, plus 15-digit Selberg-trace-certified COMPLETE R<=95 SL_2(Z) Maass atlas (242 even + 307 odd = 549 forms; residuals 1.33e-15..1.95e-14), including the isolated 2nd Froissart dipole R=83.640021 and tightest even doublet R=84.953030 (Delta_R=0.00278).",
+      "hightemp_rmt2": {
+        "beta_range": [
+          0.02,
+          1.0
+        ],
+        "max_rel_err_y_0p01_to_0p5": 5.75e-15,
+        "euclidean_peak_enhancement": {
+          "m1_beta0p05": 17.1,
+          "m2_beta0p02": 65.99
+        },
+        "T150_asymptote_lock_m1_m2_m3": [
+          8.56e-08,
+          7.59e-07,
+          2.6e-06
+        ]
+      },
+      "R95_single_height_sweep_and_froissart_dipole": {
+        "base_count": 229,
+        "fine_sweep_recovered": 10,
+        "spectrometer_blind_R_est": 41.55498,
+        "exact_isolated_R": 41.55557767357523,
+        "blind_err_ppm": 14.4,
+        "drop_factor": 3885.5,
+        "single_height_sweep_even_count": 240,
+        "froissart_dipole_width_at_0p68_0p58": "< 1e-5"
+      },
+      "selberg_certified_R95_complete_549_audit": {
+        "n_even_complete": 242,
+        "n_odd_complete": 307,
+        "n_total_complete": 549,
+        "selberg_residuals_sigma_3_4_5_8": [
+          -1.33e-15,
+          -6e-15,
+          -9.1e-15,
+          1.95e-14
+        ],
+        "two_missed_even_forms_beyond_240": [
+          {
+            "R": 83.6400213480484,
+            "gap_to_nearest": 0.071121,
+            "a2": -0.9658146289,
+            "a3": 1.4391828524,
+            "hecke_a6_err": 1.29e-11,
+            "L1_sym2": 1.97162421,
+            "L1_FE": 6.66e-13,
+            "mechanism": "2nd isolated single-height Froissart dipole blind spot"
+          },
+          {
+            "R": 84.9530297594531,
+            "gap_to_nearest": 0.00278,
+            "a2": 1.7736635948,
+            "a3": 1.6727371718,
+            "hecke_a6_err": 6.9e-10,
+            "L1_sym2": 4.58572502,
+            "L1_FE": 6.62e-11,
+            "mechanism": "Tightest even doublet (0.00278) + large L_1=4.59 suppression"
+          }
+        ]
+      }
+    },
+    "compact_surfaces_shimura_jl_prasad_and_anabelian": {
+      "description": "Compact arithmetic hyperbolic surfaces (Bolza, Klein quartic, Kalvin arXiv:2608.01611 Thm. 3.1/4.1 12-digit locks), two-sided compact Shimura curve Jacquet-Langlands spectroscopy (60/60 holo + X^6 18-mode, X^10 9-mode, smooth genus-2 X^26 4-mode, & first-in-literature smooth genus-3 X^35 9-mode Maass locks + Chebyshev Forbidden-Systole Theorem), Prasad selection rule & 26^5-unique off-diagonal smooth-X^26 flip, genus-8 Sunada 5*sqrt(2) pinching-limit collar OPE, 42-digit Igusa Q(sqrt(21)) Belyi Profinite-Archimedean gap, and exact finite-T AdS_4 topological BH phase diagram.",
+      "gln_section_conjecture_audit": {
+        "true_top_level_conjuncts": 55,
+        "named_predicates_located": "53/53",
+        "inline_quantified_clauses": 2,
+        "definition_structure_sorries": 0,
+        "routine_anabelian_corpus_sorries": 7,
+        "quaternion_archimedean_hits": "53/53",
+        "shimura_unitary_similitude_hits": "43/43",
+        "indefinite_quaternion_or_shimura_curve_hits": 0
+      },
+      "kalvin_2608_01611_12digit_locks": {
+        "bolza_det_delta_exact": "4.72273280444557379355576013344491903233886976",
+        "bolza_det_delta_indep": 4.722732804441141,
+        "bolza_rel_err": 9.386299577546662e-13,
+        "bolza_digits": 12.03,
+        "bolza_heat_lock_t1p0": 1.796e-13,
+        "bolza_lambda_1": 3.8388872588449763,
+        "bolza_Z_1loop_grav": 1.0594773957594248,
+        "bolza_symmetric_curvature_d2Z_ddelta2": 0.07222136464633976,
+        "bolza_symmetric_err_pm0p06": 8.88e-16,
+        "klein_det_delta_exact": "14.2047351253409918196192944647577107159379961",
+        "klein_det_delta_indep": 14.204735125318855,
+        "klein_rel_err": 1.5584210995327877e-12,
+        "klein_digits": 11.81,
+        "klein_heat_lock_t1p2": 5.31e-13,
+        "klein_lambda_1": 2.677932906649909,
+        "klein_Z_1loop_grav": 1.0183444122017546,
+        "jacobian_L_fe_E32_E49": [
+          2.507e-39,
+          2.985e-39
+        ]
+      },
+      "compact_shimura_jacquet_langlands": {
+        "holomorphic_JL_10curves_6weights": "60/60",
+        "orbifold_E_over_H_t0p5": {
+          "X^6": 2.493,
+          "X^10": 5.189,
+          "X^22": 57.619,
+          "X^26": 0.0,
+          "X^35": 0.0
+        },
+        "X6_18mode_heat_locks": {
+          "t0p25": 4.013e-12,
+          "t0p35": 6.006e-14,
+          "t1p00": 2.218e-15
+        },
+        "X6_18mode_completeness": {
+          "R_le_6p5": 1.013e-10,
+          "R_le_7p2": 1.159e-09,
+          "R_le_7p5": 1.889e-08
+        },
+        "X10_9mode_lambda_1_and_t2p0_lock": [
+          2.342070453075834,
+          1.01e-12
+        ],
+        "X26_smooth_g2_4mode_lambda_1_and_t3p5_lock": [
+          2.14598052,
+          1.698e-08
+        ],
+        "X26_smooth_Z_1loop_grav_and_ratio_to_bolza_excess": [
+          1.1341458332,
+          2.26
+        ],
+        "X35_smooth_Z_1loop_grav_and_ratio_to_klein_excess": [
+          1.1049914546,
+          5.72
+        ],
+        "p11_split_prime_systole_jump_pct": 62.8,
+        "first_smooth_systole_jump_D_t_g": [
+          533,
+          8,
+          41
+        ],
+        "chebyshev_forbidden_systoles": "T_k(t_0) (k>=2) never primitive systole of any X^D since d_0(T_k(t_0)^2-4) = d_0(t_0^2-4)",
+        "X35_smooth_g3_9mode_maass_jl": {
+          "discriminant_D": 35,
+          "genus": 3,
+          "e2_e3": [
+            0,
+            0
+          ],
+          "area_over_pi": 8,
+          "n_certified_modes_R_le_2p40": 9,
+          "R_1": 0.954199072565,
+          "lambda_1": 1.160495870084,
+          "ratio_to_klein_lambda_1": 0.433355,
+          "ratio_to_ads4_half_floor": 2.320992,
+          "two_sided_heat_trace_rel_err_t1p5_to_t4p0": [
+            0.000285,
+            1.53e-05,
+            1.43e-06,
+            4.51e-07,
+            2.2e-07,
+            1e-07
+          ]
+        },
+        "X26_good_prime_hecke_cert": {
+          "n_modes": 4,
+          "smin_range": [
+            5.76e-15,
+            2.15e-13
+          ],
+          "good_prime_a6_a9_a10_a15_err_range": [
+            1.21e-06,
+            0.000376
+          ]
+        }
+      },
+      "prasad_selection_and_eth_regimes": {
+        "diagonal_12_partition": "6 COMPACT_X^D_ONLY / 5 CUSPED_X0(D)_ONLY / 1 VANISHES_BOTH_RANK>=1",
+        "D26_deg6_FE_range_N12000": [
+          6.638e-18,
+          1.041e-15
+        ],
+        "mixed_X26_compact_only_flip": {
+          "triple": "(f0,f1,g1)",
+          "conductor": 11881376,
+          "L_deg8": 7.5289769687,
+          "FE": 3.105e-11
+        },
+        "X35_sole_rational_triple": "VANISHES_BOTH_RANK>=1",
+        "eth_regime_I_HHL_Q_R4_vs_true_BR_dex_R1e6_1e10_1e20": [
+          1.38,
+          2.51,
+          5.46
+        ],
+        "eth_regime_II_Fixed2_Q_R8_vs_Conv_BR_BJNWeyl_R1e20_dex": [
+          14.92,
+          11.59,
+          8.26
+        ],
+        "mixed_X26_conductor_26_5_uniqueness": {
+          "N_26_4_FE0": 0.0018,
+          "N_26_5_FE0": 1.2e-10,
+          "N_26_5_L_half": 7.5289769673,
+          "N_26_6_FE0": 0.000537
+        }
+      },
+      "sunada_ope_and_galois_belyi_anabelian_gap": {
+        "sunada_group": "SL_3(F_2) ~= PSL_2(F_7), |G|=168, genus 8, 6/6 Gassmann, 0/5040 Schreier isos",
+        "pinching_collar_mu_evals": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "handle2_mixing_max": 1.03e-15,
+        "C3_phys_prob_norm": [
+          2.8867513459,
+          0.4082482905
+        ],
+        "C3_phys_L2_dA_norm": [
+          0.3077906515,
+          0.0435281714
+        ],
+        "exact_C3_ratio_5sqrt2": 7.071067811865,
+        "belyi_field": "Q(sqrt(21))",
+        "belyi_degree": 14,
+        "belyi_I1_ratio_65d": 2.6936482146,
+        "belyi_detIm5_abs_chi10_ratio_40d": 1.8352309958,
+        "igusa_1962_theta_dictionary_exact": "(chi_12^5 / chi_10^6) / I_1 = 1/486 (rel err 9.42e-43 C_+, 4.36e-40 C_-); psi_4 chi_10^2 / chi_12^2 = 144 (I_2 / I_1)"
+      },
+      "ads4_topological_bh_finite_T_and_nulls": {
+        "extremal_full_4D_BF_threshold": "lambda_1(Sigma_g) >= 1/2",
+        "r_hom_crit_over_L_and_TH_L": [
+          0.716885,
+          0.060139
+        ],
+        "r_selberg_quarter_crit_over_L_and_TH_L": [
+          0.615468,
+          0.017636
+        ],
+        "r_kim_sarnak_crit_over_L": 0.619754,
+        "smooth_X26_ratio_to_half_and_m2L2_thresh": [
+          4.292,
+          -7.188
+        ],
+        "finite_T_curve": [
+          {
+            "r_plus_over_L": 0.585,
+            "T_H_L": 0.003628596672629294,
+            "lambda_c_at_4D_BF": 0.35886675003204366,
+            "m2L2_hom_instab_onset": -1.6032489634983593
+          },
+          {
+            "r_plus_over_L": 0.59,
+            "T_H_L": 0.005975054219466919,
+            "lambda_c_at_4D_BF": 0.33484416669795386,
+            "m2L2_hom_instab_onset": -1.7242555635103074
+          },
+          {
+            "r_plus_over_L": 0.6,
+            "T_H_L": 0.01061032953945967,
+            "lambda_c_at_4D_BF": 0.29730154793179026,
+            "m2L2_hom_instab_onset": -1.880223467778012
+          },
+          {
+            "r_plus_over_L": 0.62,
+            "T_H_L": 0.019663336517482553,
+            "lambda_c_at_4D_BF": 0.23735950578585413,
+            "m2L2_hom_instab_onset": -2.054781619151914
+          },
+          {
+            "r_plus_over_L": 0.65,
+            "T_H_L": 0.03274919021314001,
+            "lambda_c_at_4D_BF": 0.16004620081553242,
+            "m2L2_hom_instab_onset": -2.180058742927319
+          },
+          {
+            "r_plus_over_L": 0.7,
+            "T_H_L": 0.05343058803799341,
+            "lambda_c_at_4D_BF": 0.04008730979603432,
+            "m2L2_hom_instab_onset": -2.246868746730545
+          },
+          {
+            "r_plus_over_L": 0.75,
+            "T_H_L": 0.07294601558378537,
+            "lambda_c_at_4D_BF": -0.07926501945315245,
+            "m2L2_hom_instab_onset": null
+          },
+          {
+            "r_plus_over_L": 0.8,
+            "T_H_L": 0.09151409227783985,
+            "lambda_c_at_4D_BF": -0.2020338539558309,
+            "m2L2_hom_instab_onset": null
+          },
+          {
+            "r_plus_over_L": 0.85,
+            "T_H_L": 0.10930199768222812,
+            "lambda_c_at_4D_BF": -0.3298506008428105,
+            "m2L2_hom_instab_onset": null
+          },
+          {
+            "r_plus_over_L": 0.9,
+            "T_H_L": 0.12643976034522797,
+            "lambda_c_at_4D_BF": -0.4635356126783681,
+            "m2L2_hom_instab_onset": null
+          },
+          {
+            "r_plus_over_L": 0.95,
+            "T_H_L": 0.14303003438390063,
+            "lambda_c_at_4D_BF": -0.6035558862471604,
+            "m2L2_hom_instab_onset": null
+          },
+          {
+            "r_plus_over_L": 1.0,
+            "T_H_L": 0.15915494309189535,
+            "lambda_c_at_4D_BF": -0.750200010000533,
+            "m2L2_hom_instab_onset": null
+          }
+        ],
+        "gwtc6_topological_horizon_allowed": "0/61 (Lambda_obs > 0, Hawking 1972 / Galloway+ 1999)",
+        "planck_PR3_exact_chi_LSS_over_RH": 3.11574,
+        "systole_over_2chi_LSS_68CL_bolza_klein_X26": [
+          10.97,
+          14.124,
+          6.907
+        ],
+        "systole_over_2chi_LSS_95CL_bolza_klein": [
+          7.757,
+          9.987
+        ]
+      }
+    },
+    "gl_d_toroidal_quantum_cosmology_and_cmb": {
+      "challenge_lean_declaration_scoped_audit": {
+        "lines": 37779,
+        "custom_axioms": 0,
+        "def_structure_abbrev_sorries": 0,
+        "total_sorries": 516,
+        "sorry_breakdown": {
+          "theorem": 419,
+          "lemma": 10,
+          "instance": 87
+        },
+        "spectral_trace_keywords": "0/13",
+        "spectral_decomp_anabelian_only": "2/2",
+        "symmetric_power_hits": 96,
+        "block_lifts_hits": 6,
+        "glLaplacian_vs_negDelta1_diff": 8.881784197001252e-16,
+        "psl2_f7_rho3_14prime_max_alg_err": 2.220446049250313e-16,
+        "true_fkl01_casimir": 273.3527077621375,
+        "lowest_fkl_table1_casimir": 240.31469263291797
+      },
+      "mod4_and_5d_elementary_resurgence": {
+        "unique_lowest_convergent_dim": "D=4 (d=3, rate +pi/6)",
+        "d5_sheet_plus_pi_k30_log10_pos_vs_neg": [
+          12.753906,
+          -42.540366
+        ],
+        "e2_true_sign": "+",
+        "const_mode_4d_lock_50dps_C50": 8.547063316052733e-42,
+        "branch2_meijerg_rel_err": 4.5336266174900444e-57,
+        "non_self_dual_5d_ewald_fe_55dps": 9.956729527758935e-56,
+        "non_self_dual_5d_z_ztilde_asymmetry": 0.14368557621879344,
+        "non_self_dual_5d_locks_C5_10_30": [
+          7.240500362499783e-36,
+          1.557795669450064e-36,
+          1.2969431126713942e-36
+        ],
+        "erratum_E8_omitted_minus_quarter_C5_rel_err": 0.00021701817026344332,
+        "tier_a_rh_sigma0p75_blowup_C2e11": 5.5853227391801825,
+        "dual_Qz_tilde_vs_primal_Qz_ratio_C5_10_30": [
+          1.3555,
+          4.3993,
+          355.9983
+        ]
+      },
+      "big_bang_3d_uniqueness_and_4d_saddle": {
+        "unique_riemann_zero_big_bang_dim": "D=3 (d=2)",
+        "omega1_4d_exact": 9.263434332150808,
+        "omega1_4d_dispersion_shift_pct": -1.6949296226575121,
+        "rho1_distillation_alpha1_vs_alpha2_vs_4thirds": [
+          1.321839,
+          1.328195,
+          1.333333
+        ],
+        "overdamped_mu_crit": 0.8660254037844386,
+        "unsub_saddle_over_zeros_T1e_2_to_1e_6": [
+          67.276,
+          787.6972,
+          8650.2021,
+          881528.8361
+        ],
+        "sub_over_zeros_T1e_6": 8084168.0136,
+        "exact_half_residue_c0_analytic": -3.1023866680806065,
+        "T1e_1000_c0_rel_err": 0.0029317008218052647,
+        "chiral_standing_wave_visibility": 4.594298804943394e-13,
+        "nodal_hypersurface_5d_uniqueness": {
+          "y1_star_at_y2_1": 3.720313985855398,
+          "E_half_at_y1_star": 5.6e-19,
+          "dE_ds_at_y1_star": 0.57898,
+          "nodal_derivative_saddle_over_zeros_T1e2_to_1e6": [
+            61.2,
+            138.68,
+            488.98,
+            25594.26
+          ],
+          "analytic_derivative_saddle_rel_err_T1e50": 0.02084
+        }
+      },
+      "oneloop_4d_cusp_rs_and_3d_kuznetsov": {
+        "c1_exact": 0.7342326573554695,
+        "c3_log_exact_3zeta3_over_64": 0.056346417335605976,
+        "c3_const_est": 0.12892786701383638,
+        "kappa_1_amp_exact": 1.3395638168700927,
+        "norm_ratio_C2e11_cured": 0.999541928085155,
+        "C_node_exact": 2.6381900342884155,
+        "rs_mode1_R13p78_exact": 7.519448119093315e-09,
+        "rs_mode8_R26p15_exact": 1.778187373542516e-18,
+        "rs_mode8_naive_grid_wall_ratio": 7470.8169547762,
+        "rs_mode20_R35p84_exact": 3.944946566060983e-24,
+        "K11_universal_kloosterman_constant": 1.971981665670571,
+        "K11_direct_C11_gauss10k": 1.9719565788807645,
+        "max_accelerated_kuznetsov_rel_err": 6.355641784321327e-07,
+        "sduality_4G_chi0_sq_rel_diff": 0.0,
+        "cauchy_bessel_derivative_theorem_max_rel_err": 1.7e-18,
+        "true_kuznetsov_asymptotic_tail": "O(c^{-2} ln c)",
+        "K11_exact_10digit_C250k": 1.971981109,
+        "K11_uncertainty": 3e-09
+      },
+      "sl3z_measure_cmb_collapse_and_planck_pr3": {
+        "V3_coord_exact_zeta3_over_16": 0.07512855644747464,
+        "V3_coord_10M_mc": 0.07506897026860893,
+        "V3_coord_10M_se": 3.4365778144680345e-05,
+        "V3_zscore": -1.733881264520062,
+        "unfolding_coord_exact_pi_over_24": 0.1308996938995747,
+        "unfolding_coord_mc": 0.13197795385201294,
+        "unfolding_zscore": 1.5583194700831011,
+        "measure_invariant_ratio_EE_over_V3": 10.947462220961645,
+        "cmb_l2_true_sub_ratio_invariant": 1.952668677071212e-06,
+        "cmb_l2_true_unsub_alpha_half_plus": 9.259694010251083e-18,
+        "cmb_collapse_dex_l2_to_l30": [
+          11.324032,
+          19.670073,
+          35.787149,
+          74.748637,
+          224.073389
+        ],
+        "non_circular_asymmetric_3d_lattice_lock_l2": 1.3249967195539192e-06,
+        "planck_pr3_sha256": "ccf3113604020536f6f13ccf51680a7316ad0f32da558eee7f625e613bdd5522",
+        "planck_pr3_multipoles": 2507,
+        "planck_pr3_D2_obs_uK2": 225.895,
+        "qg_cmb_dex_below_CV_sub_quad_unsub_l2": [
+          5.5104,
+          11.1021,
+          16.8344
+        ],
+        "quartic_hilltop_mu10_P_flat_vs_DeWitt": [
+          0.316523,
+          0.3682
+        ],
+        "classical_T3_X3p24_N45_R40_dC2_cubic_hex_aniso": [
+          -0.193611,
+          -0.181138,
+          -0.216692
+        ],
+        "symbolic_sympy_jacobian_exact": "4/3 * (bc - f^2)/(y_1 y_2)^3; unfolding = pi/24; V_3^{coord} = zeta(3)/16; Goldfeld Haar = 4 * d*z"
+      }
+    },
+    "ttbar_beyond_hagedorn_rh_and_blind_bh_spectroscopy": {
+      "description": "46-digit Mellin-Barnes duality, 35.1-digit zero-truncation Cauchy RH resurgence above Hagedorn, 80x C11 blind 8-zero BH lattice spectrometer (499,984 saddles, zero zeta input), and Universal tau-Independent Beyond-Hagedorn Real-Part Limit.",
+      "mellin_barnes_v_chi_rel_err": 2.69e-46,
+      "mellin_barnes_G_Im_rel_err": 3.33e-46,
+      "eq_A3_S_invariance_buggy_vs_cured": [
+        0.00096676,
+        1.8707e-46
+      ],
+      "cauchy_lock_tau_i_lam100_rel_err": 8.069e-36,
+      "cauchy_lock_tau_i_rh_gain": 5.577e+33,
+      "cauchy_lock_nonCM_lam100_rel_err": 2.238e-35,
+      "cauchy_lock_nonCM_rh_gain": 5.095e+32,
+      "c11_blind_bh_spectrometer": {
+        "max_saddles_tau_i": 499984,
+        "max_saddles_nonCM": 370367,
+        "bitwise_1T_vs_12T": 0.0,
+        "time_domain_r_tau_i_and_nonCM": [
+          0.9588,
+          0.8951
+        ],
+        "offzero_snr_gamma1_tau_i_and_nonCM": [
+          12.1,
+          8.65
+        ],
+        "matched_filter_12zero_Z_tau_i_and_nonCM": [
+          4.67,
+          4.7
+        ],
+        "k1_to_k8_amp_ratio_tau_i": [
+          0.9964,
+          1.0146
+        ],
+        "k1_to_k8_amp_ratio_nonCM": [
+          0.9798,
+          1.0132
+        ]
+      },
+      "universal_tau_independent_real_limit_c0p5": 1.213725536041,
+      "real_limit_diff_CM_and_nonCM": [
+        0.000529,
+        0.000673
+      ]
+    },
+    "ttbar_virasoro_wall_monster_242_and_e8_branch_cut": {
+      "description": "Light-Twist Convergence Wedge = Complex-Energy Branch-Point Theorem, Universal Virasoro Stress-Tensor Wall blocking all lambda<0 cutoff AdS_3 (44-digit Ising & true SU(2)_1 direct proof), 242/242 Monster Hecke-sign lock (p=1.41e-73), and 138/138 positive E_8 with Exact 2-Term Branch-Cut Theorem.",
+      "ising_44d_wall_t12_to_t36_abs_e": [
+        1.193e-08,
+        8.432e-23
+      ],
+      "ising_44d_two_grid_rel_diff_t36": 9.28e-06,
+      "ising_lam_neg5_blowup_t12_to_t36": [
+        0.226,
+        21.6291
+      ],
+      "ising_lam_neg5_slope_obs_vs_exact": [
+        0.2189,
+        0.2045
+      ],
+      "su2_1_lam_neg5_blowup_t4_to_t28": [
+        1.8478,
+        2481.79
+      ],
+      "monster_hecke_sign_242_of_242": {
+        "n_even_forms_R_le_95": 242,
+        "exact_sign_matches": "242/242",
+        "chance_p": 1.41e-73,
+        "ratio_R60_95_mean_std": [
+          1.0000000068,
+          7.35e-08
+        ],
+        "smallest_a2_mode_38_R45p36": {
+          "a2": -0.003274,
+          "a3": 0.5246,
+          "ratio_mon": 0.9959
+        }
+      },
+      "e8_138_positive_and_2term_branch_cut_theorem": {
+        "strictly_positive_R_le_75": "138/138",
+        "chance_p": 2.87e-42,
+        "formula": "v_E8(R) = v_E8^lead(R) * (1 - 3/(16*sqrt(2)*R) - 335/(1024*R^2) + O(R^{-3}))",
+        "band_35_55_n45_lead_mean_std": [
+          0.99691,
+          0.00042
+        ],
+        "band_35_55_n45_2term_mean_std": [
+          0.9999968,
+          2.78e-05
+        ],
+        "band_35_55_max_abs_err": 0.000138
+      }
+    },
+    "ttbar_single_trace_lst_dmvv_and_chaos_desuppression": {
+      "description": "Exact single-trace TTbar coset invariance chi'=N*chi ([T_N^{ST}, T_chi]=0), exact E_1^r +a ln(a/d) shift, exact Factorized Finite-chi DMVV Mellin-L-Function Identity, and 1.834e6x-5.020e6x Long-String Chaos De-Suppression in Sym^N(E_8).",
+      "coset_invariance_max_err_Es_E1r_Maass": [
+        3.5e-35,
+        1.37e-36,
+        1.85e-12
+      ],
+      "single_trace_hagedorn_const_c0p5": 3.8197186342,
+      "exact_Im_ZN_vs_pert_max_dev_pct_N1_to_6": 0.975,
+      "ramanujan_372_primes_violations": 0,
+      "symN_E8_cured_36mode_desuppression_N10_N18": [
+        1834453.3,
+        5020262.3
+      ],
+      "symN_E8_6_vs_36mode_rel_diff_N10": 1.52e-05,
+      "dmvv_finite_chi_M_C_gr6621_3_rel_err": 8.22e-36,
+      "dmvv_finite_chi_1d_log_quad_rel_err": 5.07e-11
+    },
+    "ttbar_spin_structure_2adic_gauging_and_universal_ode3": {
+      "description": "24-digit CM & 17-20-digit non-CM 2-adic + RH spin-structure resurgence (Tabor-Yan 2610.36028v1), Exact Fermion-Parity Gauging Cancellation Theorem, complete [0.1,13.0] Gamma_0(2) Maass atlas (11 distinct / 13 w/ mult), Richardson C11 anomalies (0.20%-0.51%), Exact Closed-Form Finite Whittaker-W Theorem (6.36e-38), and Universal All-Weight Homogeneous 3rd-Order Operator Factorization (1.35e-31 across 9 weights).",
+      "cm_24d_lock_eps0p005_err_and_gains": [
+        9.241e-24,
+        4.15e+18,
+        4.34e+17
+      ],
+      "nonCM_all3_parity_and_NSplus_err_range": [
+        4.97e-20,
+        3.85e-17
+      ],
+      "gauging_2adic_cancellation_sum": 2.71e-20,
+      "fermionic_2thirds_plateau_NSplus_NSminus": [
+        0.66676,
+        0.66648
+      ],
+      "gamma0_2_complete_R_le_13_distinct_and_with_mult": [
+        11,
+        13
+      ],
+      "gamma0_2_lowest_odd_and_even_lambda_1": [
+        29.597516,
+        79.867725
+      ],
+      "c11_rademacher_cocycle_pairs_pass": "500/500",
+      "c11_richardson_max_rel_err_pct": 0.511,
+      "whittaker_even_2m_max_rel_err_21tests": 6.36e-38,
+      "universal_ode3_factorization_max_rel_err_9weights": 1.35e-31,
+      "holomorphic_1term_reduction_k1_to_k12_max_err": 2.2e-36,
+      "lvk_gwtc6_o4c_61bbh_log10_lPl2_over_rH2_range": [
+        -80.507,
+        -78.851
+      ],
+      "eht_sgrA_m87_log10_lPl2_over_rH2": [
+        -89.473,
+        -95.862
+      ],
+      "extreme_10TeV_string_10Msun_log10_TH_over_Tstr": -25.274
+    },
+    "higher_dim_bkl_e10_and_h4_arthur_spectroscopy": {
+      "gln_split_vs_real_rank1_scope": {
+        "lorentzian_bkl_kac_moody_endoscopy_hits_in_Challenge_lean": 0,
+        "orthogonal_hits_count": 7,
+        "orthogonal_hits_scope": "Strictly maximal-compact K=SO(n) invariance inside GL_n(R); Results.arthurForm (L37770) and Results.genericTempered (L37775) cover split Chevalley groups at finite places HeightOneSpectrum only",
+        "bridges": [
+          "Bridge A: Tier-A _root_.RiemannHypothesis (L37637) + GrandRiemannCuspidal (L37636) governing O(n,1) scattering resonances and double-critical-line E_10 resurgence",
+          "Bridge B: External Arthur (2013) / Taibi (2019) endoscopic transfer SO(n,1) -> GL_N composed with gln Results.ramanujan_selberg (L37630)"
+        ]
+      },
+      "bkl_14_billiards_and_alcove_hardy_mass_gap": {
+        "n_billiards": 14,
+        "critical_pure_gr_second_cusp_D10_AE9": "Spontaneous 2nd exceptional affine E_7 cusp at D=10 (max S_ii = 1); D=11 AE_10 has 2 ultra-ideal vertices (max S_ii = 10/9, Vol = inf); 11D M-theory E_10 restores unique E_8 cusp",
+        "e10_exact_volume": 4.650870631623848e-11,
+        "e10_exact_volume_formula": "zeta(5) / (32 * |W(E_8)|) = zeta(5) / 22295347200",
+        "e10_mc_1p5M_volume": 4.651595872813412e-11,
+        "e10_mc_ratio": 1.000155936647589,
+        "alcove_hardy_theorem_formula": "lambda_1^Dir(Gamma \\ H^n) >= (n-1)^2/4 + 4*pi^2*|rho_A|^2*y_min^2 (root Weyl vector rho_A = (1/2) sum_{alpha>0} alpha)",
+        "alcove_hardy_benchmarks": {
+          "GR_D4_AE3": {
+            "lambda_cont": 0.25,
+            "lambda1_Dir_bound": 29.858813,
+            "gain_vs_KKN09": 119.435
+          },
+          "GR_D5_AE4": {
+            "lambda_cont": 1.0,
+            "lambda1_Dir_bound": 106.27578,
+            "gain_vs_KKN09": 106.276
+          },
+          "GR_D6_AE5": {
+            "lambda_cont": 2.25,
+            "lambda1_Dir_bound": 199.642088,
+            "R1_Dir_bound": 14.049629,
+            "gain_vs_KKN09": 88.73
+          },
+          "SUGRA5D_G2pp": {
+            "lambda_cont": 1.0,
+            "lambda1_Dir_bound": 246.643487,
+            "gain_vs_KKN09": 246.643
+          },
+          "SUGRA10D_E7pp": {
+            "lambda_cont": 12.25,
+            "lambda1_Dir_bound": 3950.222156,
+            "gain_vs_KKN09": 322.467
+          },
+          "MTheory_E10": {
+            "lambda_cont": 16.0,
+            "lambda1_Dir_bound": 24492.618915,
+            "R1_Dir_bound": 156.450052,
+            "gain_vs_KKN09": 1530.789
+          }
+        },
+        "multi_cusp_scope_control": "Multi-cusp billiards (AE_9, DE_10, BE_10) have y_min = 0 in any single-cusp chart, so the single-cusp theorem reduces honestly to lambda_cont = (n-1)^2/4."
+      },
+      "e10_61digit_eisenstein_residual_cancellation_and_rh_resurgence": {
+        "e10_axis_fe_rel_err_range": [
+          2.5029658730190017e-61,
+          1.6766507672467798e-60
+        ],
+        "e10_axis_bounce_rel_err_range": [
+          3.025119654035895e-48,
+          5.3876076066947806e-46
+        ],
+        "e10_axis_unitarity_max_err": 7.000892187593784e-61,
+        "e10_res_s8_32_over_zeta5_err": 9.956824444577827e-60,
+        "e10_generic_8d_56880vecs_weyl_err": 9.384573310474881e-16,
+        "e10_generic_8d_affine_wall_err": 1.8786368484012e-15,
+        "universal_residual_cancellation_lattices": "12/12 sub-continuum residual poles annihilated (4 Mechanism I Riemann trivial zero, 5 Mechanism II unitarity-forced bad-prime zero, 3 Mechanism III non-principal chi_D)",
+        "double_critical_line_rh_resurgence": {
+          "n_zeros_per_line": 60,
+          "lines": [
+            "Re(s) = 7/2 (zeta(s-3)=0)",
+            "Re(s) = 1/2 (zeta(s)=0)"
+          ],
+          "s5_power_law": "0 identically (annihilated by zeta(-2) = 0)",
+          "tau_0p08_rel_err": 1.1941360651068969e-60,
+          "tau_0p30_rel_err": 9.595039479481541e-61,
+          "rh_gain_range": [
+            1.7849061520154318e+46,
+            1.2934182426070655e+49
+          ],
+          "offline_beta065_blowup_range": [
+            8.174265066479516e+45,
+            2.551804345621123e+48
+          ]
+        }
+      },
+      "h4_6d_pure_gr_ae5_maass_and_arthur_cap_spectroscopy": {
+        "n_certified_h4_modes": 23,
+        "sector_counts": {
+          "Neu_sig+": 10,
+          "Neu_sig-": 9,
+          "Dir_sig+": 3,
+          "Dir_sig-": 1
+        },
+        "sub_continuum_null_min_sv_range": [
+          0.2242,
+          0.6319
+        ],
+        "global_neumann_ground_state_CAP": {
+          "sector": "Neu_sig-",
+          "R": 7.2208719196,
+          "lambda": 54.390991,
+          "parent": "Gamma0(2) odd W2=+1 Pitale CAP lift (non-tempered, breaches Ramanujan by p^{+1/2})"
+        },
+        "lowest_generic_tempered_neumann": {
+          "sector": "Neu_sig-",
+          "R": 13.78811775,
+          "lambda": 192.3622,
+          "ratio_vs_CAP_gs": 3.5367
+        },
+        "first_6d_pure_gr_dirichlet_mode": {
+          "sector": "Dir_sig+",
+          "R": 23.204481463,
+          "lambda": 540.698,
+          "dR_two_height": 1.34e-07,
+          "oos": 4.2e-07,
+          "ratio_vs_alcove_hardy": 2.7083,
+          "ratio_vs_CAP_gs": 9.9409
+        },
+        "arthur_decomposition": {
+          "CAP_Pitale": 12,
+          "Generic_Tempered_SO41": 11,
+          "Dirichlet_CAP": 0
+        },
+        "unified_arthur_selection_34_2d_parents": {
+          "exact_matches": "34/34 (100%)",
+          "combinatorial_p_value": 1.82e-09,
+          "significance_sigma": ">6.0",
+          "rule": "epsilon_glob(pi_0) * epsilon_2(pi_{0,2}) == +1 with outer involution sigma == parity(pi_0)",
+          "q_sqrt_m3_pitale_shifts_verified": {
+            "p2_inert": "+2^{-1/2}",
+            "p3_ramified": "0",
+            "p5_inert": "+5^{-1/2}",
+            "p7_split": "-7^{-1/2}"
+          }
+        },
+        "dirichlet_cap_annihilation_theorem": "Spherical Pitale-Arthur CAP lifts are strictly W(A_3)-even (c(w*m) = +c(m)); imposing Dirichlet vanishing c(s_i*m) = -c(m) forces c(m) == 0 identically (0/4 Dirichlet CAP observed)."
+      },
+      "bkl_interior_gwtc6_eht_confrontation": {
+        "n_gwtc6_o4c_bbhs": 61,
+        "rho_Pl_range": [
+          91.3844,
+          111.1477
+        ],
+        "T_hyp_range": [
+          4.5151,
+          4.7109
+        ],
+        "KLKSS_kasner_eras_range": [
+          1.9026,
+          1.9851
+        ],
+        "exterior_perturbative_suppression_log10": [
+          -95.86,
+          -78.85
+        ],
+        "verdict": "Unambiguous observational null for exterior astrophysical BHs (causally hidden behind horizon, <2.0 Kasner eras before Planck curvature, 79-96 dex perturbative suppression); strictly Planck-scale (M ~ 1-10 M_Pl) singularity physics."
+      }
+    },
+    "bh_1overphi10_m67_Qsqrt5_and_m100_frontier": {
+      "description": "Bias-free 640-bit DCT-I Petersson projections of 1/Phi_10 for 61.a1 and irrational Q(sqrt(5)) abelian surface 67.2.a.b, exact m=100 recurrence, cubic m=97 Skoruppa-Zagier splitting, M_24 to C=200,000, & 7-level Weil Kloosterman to C=16,000",
+      "m100_exact_recurrence": {
+        "p24_101": "42858230146280763122576588095449376191360",
+        "p24_101_digits": 41,
+        "all_102_p24_locks_passed": true,
+        "all_5_chl_orbifolds_verified": true
+      },
+      "m61_61a1_bias_free_640bit": {
+        "alpha_certified": "21836500853815618164661701.697452286",
+        "grid_rel_diff": 8.331637985434764e-12,
+        "split_height_rel_diff": 3.4465126219656314e-39,
+        "fft_12cW_integrality_err": 9.614382057870634e-116
+      },
+      "m67_67_2_a_b_Qsqrt5_first_irrational": {
+        "dim_weak": 419,
+        "dim_cusp": 2,
+        "hecke_field": "Q(sqrt(5))",
+        "Z_phi_discriminants_verified": 1272,
+        "Z_phi_max_err": 1.142987391282275e-100,
+        "alpha_plus_certified": "1496231957859850857633853537.066488",
+        "alpha_minus_certified": "-7144931782693113042828845980.4064678",
+        "ratio_minus_over_plus": -4.775284,
+        "grid_rel_diffs": [
+          1.2660059585638143e-10,
+          2.6937273414606083e-11
+        ],
+        "split_height_rel_diffs": [
+          4.2286830032487235e-41,
+          2.487994797024446e-42
+        ],
+        "gram_orthogonality_cos": 7.86738043663143e-51
+      },
+      "higher_index_skoruppa_zagier_unlocked": {
+        "m73_dim": 2,
+        "m73_field": "Q(sqrt(5))",
+        "m79_dim": 1,
+        "m79_a2": -1,
+        "m97_dim": 3,
+        "m97_field": "Q(cos(2*pi/7))",
+        "m97_a2_eigenvalues": [
+          "0.246979603717467061",
+          "-1.44504186791262880",
+          "-2.80193773580483825"
+        ]
+      },
+      "m24_rademacher_C200k": {
+        "n_exact_ints_C50k": 10,
+        "n1_C200k_smooth_err": 0.0005339059913183064,
+        "n1_C200k_cancel_ratio": 52614.37,
+        "n2_C200k_smooth_err": 0.000669516851132812,
+        "n2_C200k_cancel_ratio": 84794.32
+      },
+      "weil_kloosterman_7levels_C16k": {
+        "m1_N4": {
+          "m": 1,
+          "level_4m": 4,
+          "sharp_cancel_ratio": 18.63,
+          "top_dyadic_shell_cancel_ratio": 124.33
+        },
+        "m37_N148": {
+          "m": 37,
+          "level_4m": 148,
+          "sharp_cancel_ratio": 43.08,
+          "top_dyadic_shell_cancel_ratio": 45.53
+        },
+        "m43_N172": {
+          "m": 43,
+          "level_4m": 172,
+          "sharp_cancel_ratio": 212.97,
+          "top_dyadic_shell_cancel_ratio": 27.23
+        },
+        "m53_N212": {
+          "m": 53,
+          "level_4m": 212,
+          "sharp_cancel_ratio": 49.0,
+          "top_dyadic_shell_cancel_ratio": 40.31
+        },
+        "m61_N244": {
+          "m": 61,
+          "level_4m": 244,
+          "sharp_cancel_ratio": 28.61,
+          "top_dyadic_shell_cancel_ratio": 26.51
+        },
+        "m67_N268": {
+          "m": 67,
+          "level_4m": 268,
+          "sharp_cancel_ratio": 54.13,
+          "top_dyadic_shell_cancel_ratio": 20.21
+        },
+        "m97_N388": {
+          "m": 97,
+          "level_4m": 388,
+          "sharp_cancel_ratio": 25.7,
+          "top_dyadic_shell_cancel_ratio": 15.01
+        }
+      }
+    },
+    "higher_rank_deg12_rs_and_bf640_sugra_frontier": {
+      "description": "First non-circular degree-12 Rankin-Selberg FE locks, 247-zero higher-rank GUE courtroom, 162-digit 8D SUGRA GRV Eq. B.47, 140-digit anisotropic 3D Epstein curve, 4.01e-20 2D A_2 box, 147-digit AdS_5 cocycles, & S_3(10^8)",
+      "deg12_rankin_selberg_noncircular": {
+        "Sp4_01_x_SL3_01_true_fe": 1.1115323059289306e-07,
+        "Sp4_01_x_SL3_01_flip_a2_null": 0.13301705652263646,
+        "Sp4_01_x_SL3_01_null_separation": 1196699.9,
+        "SL4_01_x_SL3_01_true_fe": 3.2858098334417196e-06,
+        "SL4_01_x_SL3_01_flip_a2_null": 0.06780350362615283,
+        "SL4_01_x_SL3_01_null_separation": 20635.2
+      },
+      "deep_N520_sp4_sl4_oos_locks": {
+        "Sp4_10_oos_rms": 0.00016523619623385848,
+        "Sp4_07_oos_rms": 0.00910093260919872,
+        "SL4_05_oos_rms": 0.012786136493810012,
+        "Sp4_exact_macdonald_plancherel_p2": 1.9375
+      },
+      "higher_rank_247_grh_zeros_courtroom": {
+        "n_spacings": 230,
+        "ks_gue_p": 0.12002136661918328,
+        "ks_goe_p": 0.00010203331115777028,
+        "ks_poisson_p": 2.4876960724438028e-26,
+        "llr_gue_minus_goe": 25.99122258822382,
+        "bayes_gue_over_goe": 194019127832.4439,
+        "llr_gue_minus_poisson": 141.9545831237764,
+        "r_mean": 0.6334694466029298,
+        "r_se": 0.013599213445220828,
+        "r_z_vs_gue": 2.2655315123211923,
+        "r_z_vs_goe": 7.557014015324992,
+        "r_z_vs_poisson": 18.1760105169756
+      },
+      "grv_b47_162digit_lock": {
+        "rel_diff": 9.0538808917816e-162,
+        "exact_s_half_kronecker_limit": "-2.57198087066849008138561421719"
+      },
+      "anisotropic_3d_torus_epstein_140d": {
+        "minimum_at_isotropic_SC_lam_1": true,
+        "lam2_s5_2_ewald_rel_err": 3.588165599851777e-172,
+        "sc_s_minus1_exact_zero": 0.0
+      },
+      "minimax_2d_a2_double_rh_box": {
+        "box": [
+          -0.8333333333333334,
+          -0.16666666666666666,
+          -0.8333333333333334,
+          0.6666666666666666
+        ],
+        "uniform_pole_clearance": "1/3",
+        "rel_diff": 4.005252283583194e-20,
+        "n_conj_pairs_vanishing_by_RH": 44
+      },
+      "ads5_elliptic_gamma_147d_m91": {
+        "n_pairs": 12,
+        "max_m": 91,
+        "worst_err_vs_theorem": 5.036194403110213e-147
+      },
+      "order3_sieve_100M": {
+        "S3_at_1e8": 641884220,
+        "S3_over_M_log_M": 0.348458
+      }
+    },
+    "su4_nekrasov_mass_inversion_and_giant_graviton_P9_P11": {
+      "description": "First direct non-perturbative SU(4) (N=4) K=5..6 3D-Cartan Nekrasov Maass measurement, large-N DGW to N=1,000, exact giant-graviton P_9, P_10, & P_11 (deg 18, 21, 24) refuting strict all-positivity, & exact cumulant laws r_1, r_2, kappa_2, kappa_3",
+      "su4_nekrasov_K5_K6": {
+        "n_cartan_nodes": 14256,
+        "c11_dd_barnes_grid_build_s": 0.646,
+        "C_at_i": "3.41793955619534886",
+        "H_at_i": "100.786424581388123",
+        "err_C_vs_DGW_i": 9.031575954542311e-13,
+        "S_modularity_H": 1.877873338670265e-12,
+        "H_phi1_K5": -4.453248544504566e-11,
+        "H_phi1_IBP_K5": -4.4478023710396185e-11,
+        "IBP_rel_err": 0.0012229664278827748,
+        "SNR_vs_C_null": 2536.2,
+        "delta_K5_K4": -6.242e-12,
+        "delta_K6_K5": 2.538e-14,
+        "instanton_convergence_ratio_K5_to_K6": 246.0,
+        "mu_eff_N2_N3_N4_Ninf": [
+          -1.6746,
+          -3.4089,
+          -4.0465,
+          12.0
+        ],
+        "dgw_N1000_N_times_TB1": -6.77866000549735e-10
+      },
+      "giant_graviton_P9_P10_P11": {
+        "P9_degree": 18,
+        "P9_zero_coeff_power": 17,
+        "P9_all_positive": false,
+        "P9_oos_N_verified": true,
+        "P10_degree": 21,
+        "P10_first_negative_coeff": "-1/1723680 (N^20)",
+        "P10_zero_coeff_power": 19,
+        "P10_oos_N_verified": true,
+        "P11_degree": 24,
+        "P11_leading_coeff": "1/76204800",
+        "P11_c0": "1/210",
+        "P11_n_negative_coeffs": 3,
+        "P11_negative_terms": {
+          "N^23": "-1/8467200",
+          "N^20": "-41/25401600",
+          "N^19": "-1741/76204800"
+        },
+        "P11_oos_N27_verified": true,
+        "P11_blind_6th_prime_verified": true,
+        "exact_cumulant_laws": {
+          "r1_s": "-(s-9)*(s-2)/2 (s=4..11)",
+          "r2_s": "(s-10)*(3*s^3 - 40*s^2 + 125*s - 120)/24 (s=5..11)",
+          "kappa2_s": "-(2*s^3 - 27*s^2 + 91*s - 114)/6 (s=5..11)",
+          "kappa3_s": "-(1/4)*s^2*(s-11)^2 + 60*s - 45 (s=6..11, blind pred +615 == exact +615 at s=11)",
+          "P11_blind_5_of_5_exact": {
+            "r1": -9,
+            "r2": 17,
+            "kappa2": -47,
+            "kappa3": 615,
+            "r3": 295
+          }
+        }
+      }
+    },
+    "c48_extremal_zeros_highweight_S96_and_all3_rmt": {
+      "description": "First 47-55d c=48 extremal holomorphic CFT off-line zero atlas over Q(sqrt(144169)), 60-digit CM/non-CM Narain zero atlases, Virasoro BSD-5 barrier, 21/21 60d S_72/S_84/S_96 Lehmer atlas, Rubinstein-Lavrik Delta_12 past t=100, 14/14 AGM Shimura degrees, & all-3-class RMT",
+      "c48_extremal_Qsqrt144169": {
+        "n_certified_zeros": 8,
+        "deepest_P48p_minus_Lambda24sq": "9.1369779880 + 20.9712933327i (rel_res 1.70e-47)",
+        "deepest_P48p_minus_E8_6": "6.9034392068 + 22.0938031178i (rel_res 8.84e-49)",
+        "Lambda48_fe_rel_err": 2.3750130457832674e-57,
+        "noncircular_2d_rs_exact_diff_rel_err": 6.633556e-14,
+        "kissing_52416000_err": 1.0482365321009295e-60
+      },
+      "narain_60d_complete_atlases": {
+        "cm_t1000_complete": "204/204",
+        "cm_record_zero_60d": "3.5915360519434943131233968380 + 720.68159007299203550541227904i",
+        "cm_record_mp82_res": 1.8581862628056871e-59,
+        "noncm_2i_t40_complete": "10/10",
+        "noncm_2i_t40_max_Re": 1.6884429685515068,
+        "noncm_2i_t40_max_qd_rel_res": 2.2542669488952523e-58,
+        "noncm_phi_t40_complete": "10/10",
+        "noncm_phi_t40_max_Re": 2.066803546899154,
+        "noncm_phi_t40_max_qd_rel_res": 5.913159379448697e-60
+      },
+      "virasoro_bsd5_curvature_barrier": {
+        "n_nontrivial_contour_pts": 20,
+        "normalized_curv_range": [
+          0.4572540612313038,
+          0.46882191446634414
+        ],
+        "nontrivial_rank5_found": false
+      },
+      "high_weight_21_embeddings_S72_S84_S96": {
+        "n_embeddings": 21,
+        "all_L_half_strictly_positive": true,
+        "max_fe_rel_err": 2.15e-56,
+        "S84_emb4_tightest_t1": 0.09888331469071011,
+        "S96_emb1_tightest_t1": 0.1997250342860182,
+        "delta12_rubinstein_lavrik_t120_fe": 3.071e-56,
+        "delta12_certified_zeros_in_100_105": 4,
+        "sym2_delta12_dokchitser_fe_t0": 1.897e-63
+      },
+      "elliptic_agm_shimura_14curves": {
+        "n_curves": 14,
+        "deg_int_err_range": [
+          5.54e-39,
+          1.95e-17
+        ],
+        "cremona_82a1_equals_lmfdb_82a2_deg": 4
+      },
+      "all_3_class_rmt_gse_kramers": {
+        "gse_L1p5_cov_d1_to_d6": [
+          -0.13851871,
+          0.00249354,
+          -0.008938,
+          0.00272233,
+          -0.00447762,
+          0.00213954
+        ],
+        "universal_blaschke_subadditivity_M10_all3": true,
+        "dumitriu_edelman_N4000_r_stats": {
+          "GOE": 0.5305,
+          "GUE": 0.60028,
+          "GSE": 0.67393
+        }
+      }
+    }
+  }
+}

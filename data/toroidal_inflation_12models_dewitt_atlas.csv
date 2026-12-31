@@ -1,0 +1,13 @@
+model_id,planck18_bk18_status,n_s_N60,r_N60,normalizable_flat_dphi_over_V,normalizable_DeWitt_dphi_over_sqrtV,P_N_gt_60_flat,P_N_gt_60_DeWitt
+Exponential_toy_2605_05317,RULED_OUT_gt7.4sigma,0.996000,0.032000,True,True,0.786628,
+Starobinsky_R2_Higgs_alpha1,FAVORED,0.966667,0.003333,False,False,0.658748,
+Alpha_Attractor_alpha0p1,FAVORED,0.966667,0.000333,False,False,0.637597,
+Alpha_Attractor_alpha10,FAVORED,0.966667,0.033333,False,False,0.620531,
+Chaotic_Quadratic_phi2,RULED_OUT_r_gt_0.036,0.966667,0.133333,True,False,0.090909,
+Chaotic_Quartic_phi4,RULED_OUT_r_gt_0.036,0.950000,0.266667,True,True,0.002099,
+Quartic_Hilltop_mu10Mp,FAVORED_Planck_T5,0.961481,0.004519,True,True,0.316523,0.368200
+Quadratic_Hilltop_mu15Mp,TENSION_low_ns,0.955790,0.027944,True,True,0.063905,0.140635
+Quadratic_Hilltop_mu20Mp,TENSION_r_gt_0.036,0.964198,0.051856,True,True,0.088173,0.220321
+Natural_Inflation_f5Mp,TENSION_low_ns,0.952190,0.031239,True,True,0.044186,0.115885
+Natural_Inflation_f7Mp,RULED_OUT_r_gt_0.036,0.962844,0.066990,True,True,0.064706,0.201893
+Natural_Inflation_f10Mp,RULED_OUT_r_gt_0.036,0.965939,0.096243,True,True,0.077558,0.283594

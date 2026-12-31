@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Automorphic Forms, Arithmetic Geometry, and Quantum Gravity: Computational Spectroscopy, Classical Perturbation Symmetries, and Mathematical-Physics Consequences of Arithmetic Langlands"
+message: "If you use this paper, errata catalog, or computational engine suite in your research, please cite it as below."
+type: software
+authors:
+  - family-names: Buccellato
+    given-names: Cameron
+date-released: "2026-12-31"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/astronomy-AI/automorphic-physics"
+keywords:
+  - automorphic forms
+  - Langlands program
+  - quantum gravity
+  - black holes
+  - Calabi-Yau manifolds
+  - Sato-Tate conjecture
+  - p-curvature
+  - Siegel modular forms
+  - hyperbolic 3-manifolds
+  - Ramanujan complexes
+  - L-functions
+  - Maass cusp forms
+  - Grothendieck-Katz p-curvature
+  - TTbar deformation
+  - Shimura curves
+  - quantum cosmology
+  - BKL singularities
+  - giant gravitons

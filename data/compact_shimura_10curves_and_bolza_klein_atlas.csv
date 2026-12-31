@@ -1,0 +1,13 @@
+surface,family,discriminant_D,genus,e2,e3,smooth_torsion_free,area,systole,systole_trace,systole_oriented_mult,Z_Sel_2,Z_1loop_grav,E_over_H_t0p5,certified_lambda_1,det_delta_or_heat_lock_rel,lock_type
+Bolza,arithmetic_Qsqrt2,,2,0,0,true,12.566370614359,3.057141838962,2+2*sqrt(2),24,0.943861571755,1.059477395759,0.000000,3.838887258845,9.3863e-13,kalvin_thm31_det_delta_12p03d
+Klein_X7,arithmetic_Qcos2pi7,,3,0,0,true,25.132741228718,3.935946248830,2+3*eta+eta^2,42,0.981986043246,1.018344412202,0.000000,2.677932906650,1.5584e-12,kalvin_thm41_det_delta_11p81d
+X^6,compact_shimura_quaternion,6,0,2,2,false,2.094395102393,1.924847300238,3,4,0.881974902788,1.133819110770,2.493001,6.970432880792,2.2183e-15,maass_jl_heat_t1p0_18modes
+X^10,compact_shimura_quaternion,10,0,0,4,false,4.188790204786,1.924847300238,3,2,0.922535338066,1.083969316662,5.188760,2.342070453076,1.0099e-12,maass_jl_heat_t2p0_9modes
+X^14,compact_shimura_quaternion,14,1,2,0,false,6.283185307180,1.924847300238,3,4,0.871635311435,1.147268802538,,,,holomorphic_JL_6of6_exact
+X^15,compact_shimura_quaternion,15,1,0,2,false,8.377580409573,1.924847300238,3,2,0.916568269546,1.091026204186,,,,holomorphic_JL_6of6_exact
+X^21,compact_shimura_quaternion,21,1,4,0,false,12.566370614359,1.924847300238,3,4,0.877888916829,1.139096280669,,,,holomorphic_JL_6of6_exact
+X^22,compact_shimura_quaternion,22,0,2,4,false,10.471975511966,3.133598473945,5,8,0.979139983557,1.021304427143,57.618828,,,holomorphic_JL_6of6_exact
+X^26,compact_shimura_quaternion,26,2,0,0,true,12.566370614359,1.924847300238,3,4,0.881720825219,1.134145833237,0.000000,2.145980520000,1.6982e-08,maass_jl_heat_t3p5_4modes_smooth
+X^33,compact_shimura_quaternion,33,1,4,2,false,20.943951023932,3.133598473945,5,4,0.978209948396,1.022275434471,,,,holomorphic_JL_6of6_exact
+X^34,compact_shimura_quaternion,34,1,0,4,false,16.755160819146,1.924847300238,3,4,0.879491953675,1.137020066894,,,,holomorphic_JL_6of6_exact
+X^35,compact_shimura_quaternion,35,3,0,0,true,25.132741228718,1.924847300238,3,2,0.904984374172,1.104991454592,0.000000,,,holomorphic_JL_6of6_exact

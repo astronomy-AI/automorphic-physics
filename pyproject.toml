@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automorphic-physics-suite"
+version = "1.0.0"
+description = "Strict IEEE-754 C11 + 106/212/640-bit macOS computational engine suite (7 engines, 28 pillars) for automorphic forms, motivic Calabi-Yau geometry, Grothendieck-Katz p-curvature, hyperbolic 3-manifolds, adelic quantum gravity, mock-Jacobi black holes, and quantum bootstrap spectroscopy."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Cameron Buccellato" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "mpmath>=1.3",
+    "sympy>=1.12",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["engines"]
+include = [
+    "gln_automorphic_engine*",
+    "gln_higher_rank_engine*",
+    "gln_frontier_engine*",
+    "gln_spectral_arithmetic_engine*",
+    "gln_adelic_spectral_engine*",
+    "gln_langlands_gravity_engine*",
+    "gln_quantum_bootstrap_engine*",
+]
+
+[tool.setuptools.package-data]
+"*" = ["*.dylib", "csrc/*.c", "csrc/*.h"]

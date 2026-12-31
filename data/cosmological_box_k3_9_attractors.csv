@@ -1,0 +1,10 @@
+u,adjoint_e,hecke_field_Kf,inner_twist_characters,split_primes_verified,p_max_checked
+4/13,6,"Q(sqrt(2), sqrt(3))",chi_6(+),25,257
+3,1,Q(sqrt(2)),chi_2(+); chi_5(+),29,317
+3/4,7,"Q(sqrt(2), sqrt(7))",chi_17(+); chi_26(+),26,257
+16/13,2,Q(sqrt(2)),none (trivial),28,257
+-3,1,Q,none (trivial),27,317
+-5/4,7,"Q(sqrt(2), sqrt(7))",chi_33(+),22,257
+7/16,7,"Q(sqrt(2), sqrt(7))",chi_33(+),25,257
+7/4,5,"Q(sqrt(2), sqrt(5))",chi_42(+); chi_129(+),25,257
+1/12,3,Q(sqrt(3)),none (trivial),28,317
